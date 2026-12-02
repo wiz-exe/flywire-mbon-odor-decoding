@@ -1,0 +1,37 @@
+{
+  "implementation": "0625369fdf27a4ba3998940c9a01b633710f88e6a7162e352cbd496983699e9e",
+  "plan": "e835be4958de2175c4fc0c517d63179f46336e52b3d336c754fad6f9f72d7c02",
+  "native": "515914ffe845cc648643ba2c1f614f5559f13d6d6011561e89af1e8bac4acf96",
+  "regimes": [
+    [
+      0,
+      375
+    ],
+    [
+      2,
+      500
+    ],
+    [
+      2,
+      375
+    ],
+    [
+      5,
+      500
+    ],
+    [
+      5,
+      375
+    ],
+    [
+      8,
+      500
+    ],
+    [
+      8,
+      375
+    ]
+  ],
+  "dt_ms": 0.1,
+  "target_current_unit": "mV equivalent tonic drive u"
+}
