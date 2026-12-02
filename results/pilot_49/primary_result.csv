@@ -1,0 +1,2 @@
+cohort,test_window,reader,duration_ms,input_odor,eligible,estimate,lo,hi,coverage,valid_bootstrap_draws,positive,negative,tied,first_higher_hit,second_higher_hit,same_hit,winner
+36,late,direct_minus_chemical,all,all,36864,0.00021701388888888888,-0.0017089843750000184,0.0021430121527777715,0.95,10000,,,,653.0,645.0,35566.0,unresolved

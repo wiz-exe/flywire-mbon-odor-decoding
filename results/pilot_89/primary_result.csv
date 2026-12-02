@@ -1,0 +1,2 @@
+pilot,duration_ms,input_odor,metric,eligible,estimate,lo,hi,coverage,valid_bootstrap_draws,lower_above_zero
+89,all,all,chemical_minus_spike_ba,73728,0.0044487847222222255,0.0007188585069444198,0.008151584201388843,0.95,10000,True

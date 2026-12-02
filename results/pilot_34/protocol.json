@@ -1,0 +1,45 @@
+{
+  "materialization": 783,
+  "parent": 33,
+  "seed": 2026122801,
+  "donor_seed": 2026122802,
+  "bootstrap_seed": 2026122803,
+  "blocks": 1536,
+  "thresholds": {
+    "threshold": 0,
+    "tolerance": 1e-10,
+    "silence": "tie"
+  },
+  "reader": "aa5bacecf3cade52ea4851312978954b1dbce603f2be97b853f9c69aee9ddb96",
+  "anatomy": "7f550b1df5faa3368087fcd584f569524f09fb752a87a23c377fb55bcd9f47e2",
+  "parent_protocol": "217e2ebf8c46f0dec75e10ce593f701adc050b51cde256322a22b1024a7f0725",
+  "lif_params": {
+    "dt": 0.1,
+    "v0": -52.0,
+    "v_rst": -52.0,
+    "v_th": -45.0,
+    "t_mbr": 20.0,
+    "tau": 5.0,
+    "t_rfc": 2.2,
+    "t_dly": 1.8,
+    "w_syn": 0.275,
+    "f_poi": 250.0,
+    "bg_rate": 0.0,
+    "bg_weight": 0.0
+  },
+  "plan": "33385cdf85fde2b6a6e2db040c48b7d8aa47e819b6032c8f31ee9e937fd56a19",
+  "native_runner": "84fab807cddf42b2feaf5b3a54edcc93c8e0cfe67d242cd34531d632ff05efbc",
+  "donor_runner": "0867b7c5d497186ed22515e0badfdc3b25fa45227551de0a5ea8ffb2be66bb61",
+  "runner": "c923dad78e4b7f2b0044ec0b55a8ad455be973a9435c3b9bb7fac46d88b3a404",
+  "windows_steps": [
+    [
+      3750,
+      5000
+    ],
+    [
+      5000,
+      6250
+    ]
+  ],
+  "delay_steps": 18
+}

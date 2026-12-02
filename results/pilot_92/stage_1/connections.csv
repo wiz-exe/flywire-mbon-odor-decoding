@@ -1,0 +1,5 @@
+source,target,edges,positive_edges,negative_edges,abs_synapses
+MBON,MBON,1343,634,709,19983
+diğer,MBON,78245,72410,5835,361478
+MBON,hedef,1929,1161,768,49458
+diğer,hedef,67294,49249,18045,552411

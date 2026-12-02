@@ -1,0 +1,48 @@
+{
+  "frozen_utc": "2026-12-02T13:31:32.812450+00:00",
+  "training_code": "d6e3c61f0b3129e3d38bca0ded449a8b06a3c077b7d4104fe1df8c6cbbb03634",
+  "protocol": "ae6ebae0ca77ac8ce1a817c27b7fc933525f68c34782492121a35bb2e5c226f1",
+  "train_pilot": 38,
+  "blocks": 6144,
+  "physical_pairs": 36864,
+  "mirrored_rows": 73728,
+  "params": {
+    "activation": "tanh",
+    "alpha": 10.0,
+    "batch_size": 200,
+    "beta_1": 0.9,
+    "beta_2": 0.999,
+    "early_stopping": false,
+    "epsilon": 1e-08,
+    "hidden_layer_sizes": [
+      16
+    ],
+    "learning_rate": "constant",
+    "learning_rate_init": 0.001,
+    "loss": "squared_error",
+    "max_fun": 15000,
+    "max_iter": 300,
+    "momentum": 0.9,
+    "n_iter_no_change": 10,
+    "nesterovs_momentum": true,
+    "power_t": 0.5,
+    "random_state": 9301,
+    "shuffle": true,
+    "solver": "adam",
+    "tol": 0.0001,
+    "validation_fraction": 0.1,
+    "verbose": false,
+    "warm_start": false
+  },
+  "selected": {
+    "ridge": 10.0,
+    "MLP": 10.0
+  },
+  "products": {
+    "frozen_readers.npz": "6762b52df6b44a5ca75ae678ee2d7706a2fce209156fb28f9fb5e9b12ae643c5",
+    "training_cv.csv": "c2360ddc987f56e4d11ad4c9629004c1c9ea2d0afad8e8145989986c55524644",
+    "oof_scores.npz": "63c70fa81b7db156d19b2a157ef94ad1be7a07eb943507a791a12fe1c15932b5",
+    "optimizer.csv": "68316a16dbb336b4439168d697bc02db091cdf1372fe667ae94140f954160bd8",
+    "loss_curves.csv": "d123950eef2ed738a5a7b698d5e6a1f87e309ae5a45d0a828f5ef3b2ca912516"
+  }
+}

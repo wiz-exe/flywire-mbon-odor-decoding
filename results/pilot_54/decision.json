@@ -1,0 +1,21 @@
+{
+  "primary_metric": "chemical_minus_spike_ba",
+  "lower_above_zero": true,
+  "threshold": 0.0,
+  "coverage": 0.95,
+  "test_pilot": 36,
+  "blocks": 6144,
+  "presentations": 73728,
+  "bootstrap_seed": 2027011403,
+  "draws": 10000,
+  "analysis": "edeeec8ed5672095d348aa359058be25f992b3dc046607485f5a3e080dc3e23b",
+  "plan": "ec4308401616341f95cad061ade69e6527c5c7652d3ca77b6570de1b5ff667e7",
+  "protocol": "a1f689aa724a67acaa60782f890508b492faed6cf6e4a589c6f0d8d40c05343e",
+  "score_check": "f5cbb7f13f90d30affa029a7a36ab2aa8a8e07c6f9347f7f777ca8e6eb8afc3d",
+  "primary": "74d0ae5b9ca67fd39f589e51bb851a33efe4e88c310314a6c07d78280c13b066",
+  "rates": "a1ad61aa50098b0cae989f0ca2024520269046ce1517ddb91754db0642fcf4ac",
+  "confusion": "ca2306fdf79657ae666ee4d2dc04636557a052625fa7a7d9d6e3eabc69563099",
+  "block_metrics": "5c2f49b55da6ae5ddb3819b7e5d03750316df1c1b8e6326f42714864cdacf9e7",
+  "figure": "2ee5f6bedc2cc56a3672aba1e716ef77f3d9ed6122acd2fd4748da5bcde3d7f5",
+  "primary_discordance": "be13468fcd28ff246c3e7126b75e41e5496746dc2e6e772c7153cf5bc5f039c4"
+}

@@ -1,0 +1,10 @@
+/build/
+/data/
+/config/local.toml
+__pycache__/
+*.pyc
+*.nbc
+*.nbi
+.venv/
+*.egg-info/
+.env

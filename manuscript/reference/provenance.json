@@ -1,0 +1,35 @@
+{
+  "manuscript_sha256": "2314c376d026da756036f679b6649c3acc2c8d140669d950c31e27ab9fb4ee41",
+  "images": [
+    {
+      "figure": "1",
+      "member": "word/media/image1.png",
+      "sha256": "c79549b2cd1ad4af973cd1a922922f3c0ab2057ae0f6775db3d0ff172b27cf45",
+      "size_bytes": 249022
+    },
+    {
+      "figure": "2",
+      "member": "word/media/image2.png",
+      "sha256": "06c65428f08b2b380985cf8936196f22f2a1aee492fb4dc696b48d1f45dd59bc",
+      "size_bytes": 284318
+    },
+    {
+      "figure": "3",
+      "member": "word/media/image3.png",
+      "sha256": "ab34aa51ca41271bc14961243a16644efc67e7db3d623a26bea7740f0755c89e",
+      "size_bytes": 223740
+    },
+    {
+      "figure": "4",
+      "member": "word/media/image4.png",
+      "sha256": "85078dadfb21be784ea9092924fa73b1d50d085dcb554b5de403dd592a5d761e",
+      "size_bytes": 187780
+    },
+    {
+      "figure": "S1",
+      "member": "word/media/image5.png",
+      "sha256": "c376f8b744c4e2dfae9c9b3f9136cb331f93c04baaed5dbbeb20492f418f8297",
+      "size_bytes": 56206
+    }
+  ]
+}

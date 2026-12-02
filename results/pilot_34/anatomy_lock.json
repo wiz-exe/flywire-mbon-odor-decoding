@@ -1,0 +1,34 @@
+{
+  "materialization": 783,
+  "annotation": "v3.2.0",
+  "candidates": 11439,
+  "targets": 96,
+  "mbon_edges": 1929,
+  "all_target_edges": 69223,
+  "plan": "33385cdf85fde2b6a6e2db040c48b7d8aa47e819b6032c8f31ee9e937fd56a19",
+  "files": {
+    "candidate_ranking.csv": "986297e3e1cb9575996495c24aefd784c08beed3439c716592c81f23ddbfb1e2",
+    "targets.csv": "07e965900f4bad7b97359d623fa93091859ba3da8e5987b122c9856e7e8cda6b",
+    "mbons.csv": "8932052c86aec1526f58e6080e2e9a0df27478f637efff6c66fbf2d6dfc97a98",
+    "target_inputs.csv.gz": "573307cf7147e85425a3d1715eda041e641d8a1ea1419b67e63b9e2870cac960",
+    "mbon_to_targets.csv": "80fae14bc04bec6486186171081d04085f42806c8c9f2000eefd257a88eb1475"
+  },
+  "parent": "217e2ebf8c46f0dec75e10ce593f701adc050b51cde256322a22b1024a7f0725",
+  "mbon_reader": "e23cea1224bb37e131aba69968fc156a109ddac69a46d8e5e86529e588a5cd76",
+  "training_manifest": "dd963deca3565d59246344922031b2fe3906eda619575d890d47234458d0c052",
+  "mbon_inputs": "bc05f9602350799def70378516f0d3e2d47e9f86b9b39f14faa8b811b59b8905",
+  "lif_params": {
+    "dt": 0.1,
+    "v0": -52.0,
+    "v_rst": -52.0,
+    "v_th": -45.0,
+    "t_mbr": 20.0,
+    "tau": 5.0,
+    "t_rfc": 2.2,
+    "t_dly": 1.8,
+    "w_syn": 0.275,
+    "f_poi": 250.0,
+    "bg_rate": 0.0,
+    "bg_weight": 0.0
+  }
+}

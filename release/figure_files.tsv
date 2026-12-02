@@ -1,0 +1,19 @@
+figure	project_relative_path	content
+2A	results/pilot_91/donor_pairs.csv.gz	Within-recipient A/B rankings
+2B	results/pilot_90/summary.csv	Within-block and across-block ranking with recipient odor and duration matched
+2C	results/pilot_89/reader_results.csv	Single-presentation balanced accuracy by decoder
+2C	results/pilot_89/primary_result.csv	Paired input-minus-spike accuracy difference on the same single presentations
+2, projection	results/pilot_92/stage_2/projection_audit.csv	Back-projection to the MBON arrivals
+3	results/pilot_93/cell_differences.npz	Target count differences and axes
+3	results/pilot_93/dense_target_pairs.csv.gz	Timing and count categories in the 16-block subset
+3	results/pilot_93/v783_cells.csv	Source and target root IDs and annotations
+3	results/pilot_93/phase_examples.csv	Two source cell state trajectories
+4A	results/pilot_93/p92_primary_controls.csv	Both primary decoder contrasts and intervals recalculated from the archived independent test
+4A	results/pilot_92/stage_4/test_summary.csv	Original independent test summary by drive and decoder
+4B	results/pilot_92/stage_4/firing_change.csv	Change in target firing rate with drive
+4, diagnostic	results/pilot_93/tonic_transitions.csv	Target cell-presentation activity transitions
+4, diagnostic	results/pilot_93/reader_archived.csv	Dose-specific readout results
+4, diagnostic	results/pilot_93/timing_context.csv	Context-specific and latency readouts
+S1	results/pilot_94/histogram.csv	Absolute and signed count difference frequencies
+S1, readout control	results/pilot_94/reader_results.csv	Within-recipient ranking by ridge and nonlinear MLP
+S1, readout control	results/pilot_94/comparison.json	Paired MLP-minus-ridge contrast

@@ -1,0 +1,35 @@
+{
+  "primary_metric": "chemical_minus_target_spikes",
+  "estimate": 0.11588541666666667,
+  "lo95": 0.10831705729166669,
+  "hi95": 0.12348090277777778,
+  "lower_above_zero": true,
+  "archive_pilot": 89,
+  "same_cohort_pilots": [
+    89,
+    90,
+    91
+  ],
+  "chemical_result_previously_known": true,
+  "previously_known_chemical_wins": 22763,
+  "pairs": 36864,
+  "blocks": 6144,
+  "bootstrap_draws": 10000,
+  "bootstrap_seed": 2027022103,
+  "protocol_sha256": "71350b95f096b41464cad9dabcf61fa8b24cd8f7282eae3850b61e4e2c0656b4",
+  "code_sha256": "ff561f8fa92d2434e04886863a89e713ae1664c6513a58dfeb60ed9a719a49c3",
+  "score_audit_sha256": "719f55c401667d56f4b0ce71570aecc04a3832b4f07bb8fe0c0894671462ccaa",
+  "previous_decisions": {
+    "89": "59fa12cc3b76705cf8543f4bc5dedb6958d75a6fe5a3c4c48cf51aea098231b7",
+    "90": "fdde7d51e88f8999400b2d58a8af6bedb294e6c47d8c283f3c5c622adc7c18cc"
+  },
+  "files": {
+    "summary.csv": "64eebdf4293efb067880b91f47c5c6d915df5947dfbf129409b1f1a6c4a4fdbf",
+    "comparison.csv": "0449d527286f9fe23c9376043da3903861126d1d66037561e41c5f74eb422c3a",
+    "joint_outcomes.csv": "a937f8a16a2e1b9e6ce48a6898f9ee1e1b2025ee9ee8e5e37cbf54d6a53ef784",
+    "comparison.png": "771221f0019addc6ac57ff8d7adec0cbbbc4014a9a2011ca81232b3735b23872",
+    "block_results.csv.gz": "a8c10b2299174ba015fb24586d4cc137c2656aecd46f48e535e15b358d610235",
+    "bootstrap.npz": "ff16ad631fba84b2e0409fb310d50bc32dbc98e6c15e1e37870ed74d69fac08e",
+    "donor_pairs.csv.gz": "675dba1b25f12b2271fc2da7289fb7681090ae229a86fe36504cc27f463a2743"
+  }
+}

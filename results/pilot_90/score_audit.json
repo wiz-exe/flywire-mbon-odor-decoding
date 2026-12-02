@@ -1,0 +1,31 @@
+{
+  "protocol_sha256": "0e51dd95c84071504cc7d11a8123539fd959213b3d301eeae3ebb74d597174cf",
+  "plan_sha256": "364c6d2338e4f3e560f32fccbd74fe93358609953f3e9b09e10b35218bd7c467",
+  "code_sha256": "c55660f2dcac148779a3747d10e77ee77bde2ea9472215539f35231538e23fa5",
+  "pilot89_decision_sha256": "59fa12cc3b76705cf8543f4bc5dedb6958d75a6fe5a3c4c48cf51aea098231b7",
+  "source_presentations_sha256": "c3f7a614b2e29ba3c0caaae7a7b6e5fb74e2c6cbee1372eefbcf95589213fa31",
+  "features_sha256": "d689966d5d86a3967b23c229464da3207bf059167f9acc1c34917a18ffe0b069",
+  "axes_sha256": "07e965900f4bad7b97359d623fa93091859ba3da8e5987b122c9856e7e8cda6b",
+  "pilot51_reader_sha256": "06e27f7aba150172ea001b4a974fcbe67c39b08890e36193e88e245cc4d549fa",
+  "pilot48_reader_sha256": "570a31c105027b94aecbab68242b419b687b293d2dd35bfdd5f34be061111d96",
+  "thresholds_sha256": "6c3a4b4fa85b29f3c417900f476c05ca3c0ff2dbadfedd18a5fee39a5f63b97d",
+  "tolerance": 1e-10,
+  "thresholds": {
+    "pilot51": 0.0,
+    "pilot48": 15300.142874018587
+  },
+  "blocks": 6144,
+  "presentations": 73728,
+  "pilot51_archived_calls_exact": 73728,
+  "pilot51_archived_scores_bitwise_equal": true,
+  "pilot51_archive_recomputation_max_error": 0.0,
+  "pilot51_standardized_vs_raw_max_error": 2.01574867908505e-15,
+  "archived_scores_source": "round-trip Pilot 89 chemical_score",
+  "matched_background_cancels_in_pairs": 36864,
+  "pilot48_mbon_only_vs_total_pair_decisions_identical": true,
+  "scores_sha256": "6cfe7672aa44c749e5b0033d7a3f4a54dae5950d699ffc2cb67ff9e6f6dce768",
+  "presentation_scores_sha256": "6ffae8926f0f10a3341a460c6ad8b731bee3167f4fd172e9056958ca2684e70f",
+  "prior_single_calls_checked": 73728,
+  "prior_pair_calls_checked": 36864,
+  "pilot49_matched_order_rate": 0.6114908854166666
+}

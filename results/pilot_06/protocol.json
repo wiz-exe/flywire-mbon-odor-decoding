@@ -1,0 +1,103 @@
+{
+  "materialization": 783,
+  "annotation_release": "v3.2.0",
+  "source_sha256": {
+    "proofread_root_ids_783.npy": {
+      "url": "https://zenodo.org/records/10676866/files/proofread_root_ids_783.npy",
+      "sha256": "7c7b7e818e9232e5ab64793d52ba20574dbe9da3a6509fbc74193b0f259a01be"
+    },
+    "Connectivity_783.parquet": {
+      "url": "https://raw.githubusercontent.com/philshiu/Drosophila_brain_model/91bdd1e7dcf193f3e7ca5a8933497fcef63b7960/Connectivity_783.parquet",
+      "sha256": "efeb23fb99098e9c390f6869969b2a121a2ee92c833cfc45ecb2c1d8e1af0347"
+    },
+    "Completeness_783.csv": {
+      "url": "https://raw.githubusercontent.com/philshiu/Drosophila_brain_model/91bdd1e7dcf193f3e7ca5a8933497fcef63b7960/Completeness_783.csv",
+      "sha256": "bbb847a4cc2caaa7a16349722d220c087317b946d148d4d592d94d250617a311"
+    },
+    "Supplemental_file1_neuron_annotations.tsv": {
+      "url": "https://raw.githubusercontent.com/flyconnectome/flywire_annotations/v3.2.0/supplemental_files/Supplemental_file1_neuron_annotations.tsv",
+      "sha256": "b214970b55d2fbe0853bba536fdcb9e28730f4eb7ab06f600491df795da683cd"
+    },
+    "annotations_v1.1.0.tsv": {
+      "url": "https://raw.githubusercontent.com/flyconnectome/flywire_annotations/v1.1.0/supplemental_files/Supplemental_file1_annotations.tsv",
+      "sha256": "55c99c61eecf8db6cc36f1a684b35e4c4208afbab02197d753ccc8dc2a6e2e76"
+    },
+    "example.ipynb": {
+      "url": "https://raw.githubusercontent.com/philshiu/Drosophila_brain_model/91bdd1e7dcf193f3e7ca5a8933497fcef63b7960/example.ipynb",
+      "sha256": "1737c3043af700504c4791c4bfc02d1856bbeb0d36c469832e4b9399dfddda3a"
+    },
+    "sugarR_100Hz.parquet": {
+      "url": "https://raw.githubusercontent.com/philshiu/Drosophila_brain_model/91bdd1e7dcf193f3e7ca5a8933497fcef63b7960/results/example/sugarR_100Hz.parquet",
+      "sha256": "93722ec03c3faa5a85790d77ed16bdd7f1e38a7c847ed0bc3af3dc2e4d0c3d34"
+    }
+  },
+  "lif_sha256": "ad5414ab665799de68dd453ba6811a4a9510b1d74b6f5681dc530606d3ff07ab",
+  "lif_params": {
+    "dt": 0.1,
+    "v0": -52.0,
+    "v_rst": -52.0,
+    "v_th": -45.0,
+    "t_mbr": 20.0,
+    "tau": 5.0,
+    "t_rfc": 2.2,
+    "t_dly": 1.8,
+    "w_syn": 0.275,
+    "f_poi": 250.0,
+    "bg_rate": 0.0,
+    "bg_weight": 0.0
+  },
+  "seeds": {
+    "orientation_cal": 2026112801,
+    "orientation": 2026112802,
+    "motor_cal": 2026112803,
+    "motor": 2026112804,
+    "localization": 2026112805,
+    "transfer": 2026112806,
+    "water": 2026112807
+  },
+  "n_calibration": 8,
+  "n_validation": 24,
+  "pulse_ms": [
+    0,
+    250
+  ],
+  "windows_ms": [
+    [
+      -250,
+      0
+    ],
+    [
+      0,
+      50
+    ],
+    [
+      0,
+      250
+    ],
+    [
+      250,
+      500
+    ]
+  ],
+  "plan_sha256": "7d2f30615e5adcecf468f1f9030bd5870eba7f1f92c973587237eb66cadce967",
+  "runner_sha256": "54dbe6f58444bf733e11815b34a0e33fca099c2a50a8bf876fd2921a8cf0e069",
+  "continuation_sha256": "d82a6a20b9e2328b63eebe76e6607b7fa4ad693587f628e70a7b98566b84ab9b",
+  "parent_protocol_sha256": "e57ebb68eeb371814d378378c053c15d2014af4521311ce44e7c8de2ba636642",
+  "ids_sha256": "458c3454b9396db86418a08079c7ddf4978ca7e027d4736bab0c2a30a2fd2b73",
+  "nerve_refractory_zero": [
+    "A",
+    "B",
+    "X",
+    "Y",
+    "sugar",
+    "water",
+    "LC9"
+  ],
+  "baseline": "resting state, 0 mV tonic drive, no background events",
+  "turn_primary_hz": 50,
+  "sugar_hz": 100,
+  "rate_units": "nominal external Hz per cell",
+  "n_neurons": 138639,
+  "n_connections": 15091983,
+  "source_order": "ascending numeric root id within side; first 33 per odor per side; common minimum for unilateral LC9"
+}

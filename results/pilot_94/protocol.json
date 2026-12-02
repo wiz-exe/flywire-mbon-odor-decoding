@@ -1,0 +1,26 @@
+{
+  "created_utc": "2026-12-02T13:30:14.667835+00:00",
+  "plan": "42242ae231c5cba5b3cf189ede3cd7d9dea87991d27350bcaf6221cb15e9f5bf",
+  "sources": "ec1832917716d628ab397379b688e364f6a62bb3149e782bdb083a3ce9947a88",
+  "cohort_seeds": "ffd8aa5fdfc235a75af2ca040ad145eacc293765ee8fcef3ba9daab833e0918b",
+  "versions": {
+    "numpy": "2.5.5",
+    "scipy": "1.18.1",
+    "scikit-learn": "1.8.0",
+    "pandas": "3.1.1",
+    "matplotlib": "3.11.2",
+    "joblib": "1.5.3",
+    "threadpoolctl": "3.6.0"
+  },
+  "python": "3.14.3 (tags/v3.14.3:323c59a, Feb  3 2026, 16:04:56) [MSC v.1944 64 bit (AMD64)]",
+  "train": 38,
+  "test": 89,
+  "fold_seed": 2027010604,
+  "mlp_seed": 9301,
+  "histogram_seed": 9401,
+  "reader_seed": 9402,
+  "bootstrap_draws": 10000,
+  "blocks_per_cohort": 6144,
+  "physical_pairs_per_cohort": 36864,
+  "tolerance": 1e-10
+}

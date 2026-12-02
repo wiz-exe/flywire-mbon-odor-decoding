@@ -1,0 +1,2 @@
+metric,dose_mV,onset_ms,blocks,estimate,lo95,hi95,bootstrap_seed,bootstrap_draws
+paired_selected_minus_zero_hz,5,500,384,7.019694010416668,6.995297580295139,7.04416232638889,2027039203,10000

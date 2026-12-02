@@ -1,0 +1,10 @@
+{
+  "plan": "bf13e214a41ee2876c3e5036ed5ae215798d0411821dd87c3a2355ac4b177563",
+  "train_manifest": "f667ce2e91e48f3270096f4c5960db29e8a8d21f0094e6c375f241571a2b14a6",
+  "training_blocks": 6144,
+  "penalty": 10,
+  "latency": "first emission minus 500 ms; silent=0 plus separate indicator",
+  "training_contrasts": "537d1d389020f69ae95d8c2f6cec365f487e7018b64a82fdec5e799bd58d5e15",
+  "tolerance": 1e-10,
+  "weights": "99ca6eee9dd1bd806cfe1b89ef9c101ceaa39a94f77408a817b0b7bc7916a0b3"
+}

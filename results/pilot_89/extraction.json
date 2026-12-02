@@ -1,0 +1,32 @@
+{
+  "protocol": "3fc6d710c618390a7a836d7f60ede1bb50f01aa0a1f86cd6038a6e03fe6c83a3",
+  "plan": "0d77b3da91bf61031d98ea517ff10cb6479e95dfc8a5be65062cedd03793b8be",
+  "code": "515914ffe845cc648643ba2c1f614f5559f13d6d6011561e89af1e8bac4acf96",
+  "features": "d689966d5d86a3967b23c229464da3207bf059167f9acc1c34917a18ffe0b069",
+  "index": "819055e666cc03c03f4b2df5c404cf8b871639294ede903a9fec986d834f759f",
+  "manifest": "0fb4e48fa492f2cf990453466f562890314d645e510ca1686e4599307ca9b13c",
+  "blocks": 6144,
+  "pairs": 36864,
+  "presentations": 73728,
+  "materialization": 783,
+  "source_delay_steps": 18,
+  "source_emission_steps": [
+    4982,
+    6232
+  ],
+  "target_emission_steps": [
+    5000,
+    6250
+  ],
+  "native_own_exact": 36864,
+  "chronological_donor_presentations": 73728,
+  "physical_order": [
+    "pilot",
+    "block",
+    "duration_ms",
+    "input_odor",
+    "state_odor"
+  ],
+  "dt_ms": 0.1,
+  "historical_reference": "d9e60ff7e639402824b7c04b0038a407045ba45d9b2131c064b655e17e9b2121"
+}

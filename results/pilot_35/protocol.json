@@ -1,0 +1,61 @@
+{
+  "materialization": 783,
+  "parent": 34,
+  "parent_protocol": "f2cde004b441e392617fc0628263d969024d1698212a2936fee38bd42fb415cb",
+  "anatomy": "1c23027a68f03fa19431321e195ff13d6a0f9c5385196794c40261ce67f3b209",
+  "seed": 2026122901,
+  "donor_seed": 2026122902,
+  "bootstrap_seed": 2026122903,
+  "blocks": 1536,
+  "lif_params": {
+    "dt": 0.1,
+    "v0": -52.0,
+    "v_rst": -52.0,
+    "v_th": -45.0,
+    "t_mbr": 20.0,
+    "tau": 5.0,
+    "t_rfc": 2.2,
+    "t_dly": 1.8,
+    "w_syn": 0.275,
+    "f_poi": 250.0,
+    "bg_rate": 0.0,
+    "bg_weight": 0.0
+  },
+  "delay_steps": 18,
+  "windows_steps": [
+    [
+      3750,
+      5000
+    ],
+    [
+      5000,
+      6250
+    ]
+  ],
+  "plan": "80414a4d47ae66a1daf9689e1d30c2e00aa396c758a9112bee52787a60c433fe",
+  "reader": "88717cf364023cc2adc4df3d5f8b1e7da1ef5a51cc0158b675156f937ac69003",
+  "training": "583193a46370b2b9fa898f0cf22e97030e7455f928235b647f7f501bd1c0bf14",
+  "training_trials": "47b5eee800204ecdeceba2503a6cd7a8b4bb12e82a8a139149c00621fa8e11d9",
+  "training_manifest": "dd963deca3565d59246344922031b2fe3906eda619575d890d47234458d0c052",
+  "row_weight": 0.5,
+  "ridge": 1.0,
+  "threshold": 0.0,
+  "tie_tolerance": 1e-10,
+  "zero_vector": "tie",
+  "normal_equation_max_error": 2.636779683484747e-16,
+  "natural_presentations": 4608,
+  "runner": "5ac3980dbca2d581d903bf935728de13a5410eceac19365c2e5a38a16863c429",
+  "controls": {
+    "mbons.csv": "8932052c86aec1526f58e6080e2e9a0df27478f637efff6c66fbf2d6dfc97a98",
+    "targets.csv": "07e965900f4bad7b97359d623fa93091859ba3da8e5987b122c9856e7e8cda6b",
+    "mbon_to_targets.csv": "80fae14bc04bec6486186171081d04085f42806c8c9f2000eefd257a88eb1475",
+    "target_inputs.csv.gz": "573307cf7147e85425a3d1715eda041e641d8a1ea1419b67e63b9e2870cac960",
+    "target_reader.npz": "859241bc8df77884ca31175437be9abf1848b76906428a4ee30483ff48f705f5",
+    "mbon_reader.npz": "e23cea1224bb37e131aba69968fc156a109ddac69a46d8e5e86529e588a5cd76"
+  },
+  "bootstrap_draws": 10000,
+  "quantiles": [
+    0.0125,
+    0.9875
+  ]
+}

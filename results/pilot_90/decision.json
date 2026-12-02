@@ -1,0 +1,25 @@
+{
+  "reader": "pilot51",
+  "primary": "pairing_gain",
+  "estimate": 0.017722714080333084,
+  "lo95": 0.01350968252090041,
+  "hi95": 0.021815594692001464,
+  "lower_above_zero": true,
+  "blocks": 6144,
+  "total_physical_conditions": 6,
+  "presentations": 73728,
+  "bootstrap_draws": 10000,
+  "discarded_degenerate_draws": 0,
+  "prior_decision_sha256": "59fa12cc3b76705cf8543f4bc5dedb6958d75a6fe5a3c4c48cf51aea098231b7",
+  "protocol_sha256": "0e51dd95c84071504cc7d11a8123539fd959213b3d301eeae3ebb74d597174cf",
+  "score_audit_sha256": "0fbee845ce0b4e30920b0e71c3431583740e0e588903f836f939f5e1afa95fc0",
+  "code_sha256": "9b090cce6316ebc60b96b28bf3a6092075c93058a127fef20f1d848e6e3bb623",
+  "statistics_sha256": "3480c08140a0237b5169a9c366f2ea3cfa89dba04ee3554d238b704df829595f",
+  "files": {
+    "summary.csv": "f630fa4b1b7a93279ad25fe1c73533815666bf38a5da53b2c4a6a449a293f888",
+    "rank_counts.csv": "3550e7348c06001f445cf9318a9a904a059b4a51cb38637ac94a2233efb2d971",
+    "block_metrics.csv.gz": "2277bab03a1c1bda76f6f9fc17347f8f2bfe32079310d4b2d632ac94b109d6a5",
+    "bootstrap.npz": "4e3a6117e69314e30d7620d6e4ae63d1147489b3fc8f70f83f6f91b682937fa5",
+    "pairing.png": "44a3421893466c7c69919a1f0bb9c4dc2aae9cb3d719e8eb43179cce70fc0a1e"
+  }
+}

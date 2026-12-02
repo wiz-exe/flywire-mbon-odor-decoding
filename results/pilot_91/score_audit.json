@@ -1,0 +1,51 @@
+{
+  "protocol_sha256": "71350b95f096b41464cad9dabcf61fa8b24cd8f7282eae3850b61e4e2c0656b4",
+  "plan_sha256": "81d56a81e68f3f60af78f3ae2613d52df52301e88f166a5803dda42f240bc8ae",
+  "code_sha256": "b1ca80d0ae37801e2801d0a91088f335db57e5eafcbbbcdda16b5f5ff0fff55c",
+  "cohort": 89,
+  "blocks": 6144,
+  "pairs": 36864,
+  "presentations": 73728,
+  "materialization": 783,
+  "readers_sha256": {
+    "chemical": "570a31c105027b94aecbab68242b419b687b293d2dd35bfdd5f34be061111d96",
+    "target_spikes": "9abb5aba6b5d0b39eac98ca96f7180cb6dbd2eb0b4fec8406c6c7a7b36bd06d1"
+  },
+  "features_sha256": "d689966d5d86a3967b23c229464da3207bf059167f9acc1c34917a18ffe0b069",
+  "index_sha256": "819055e666cc03c03f4b2df5c404cf8b871639294ede903a9fec986d834f759f",
+  "target_roster_sha256": "07e965900f4bad7b97359d623fa93091859ba3da8e5987b122c9856e7e8cda6b",
+  "pilot89_decision_sha256": "59fa12cc3b76705cf8543f4bc5dedb6958d75a6fe5a3c4c48cf51aea098231b7",
+  "pilot90_decision_sha256": "fdde7d51e88f8999400b2d58a8af6bedb294e6c47d8c283f3c5c622adc7c18cc",
+  "pairs_sha256": "675dba1b25f12b2271fc2da7289fb7681090ae229a86fe36504cc27f463a2743",
+  "tolerance": 1e-10,
+  "source_arrival_steps": [
+    5000,
+    6250
+  ],
+  "source_emission_steps": [
+    4982,
+    6232
+  ],
+  "target_emission_steps": [
+    5000,
+    6250
+  ],
+  "labels": "physical state_odor A minus physical state_odor B",
+  "reader_counts": {
+    "chemical": {
+      "correct": 22763,
+      "tied": 0,
+      "incorrect": 14101
+    },
+    "target_spikes": {
+      "correct": 18491,
+      "tied": 0,
+      "incorrect": 18373
+    }
+  },
+  "chemical_decisions_matched_to_pilot90": 36864,
+  "chemical_previously_known_wins": 22763,
+  "pilot90_absolute_score_max_error": 0.0,
+  "chemical_non_mbon_cancellation_pairs": 36864,
+  "delta_and_absolute_pair_credits_exact": true
+}

@@ -1,0 +1,2 @@
+cohort,duration_ms,input_odor,metric,eligible,estimate,lo,hi,coverage,valid_bootstrap_draws,lower_above_zero
+36,all,all,chemical_minus_spike_ba,73728,0.007256401909722222,0.003553602430555552,0.010972764756944439,0.95,10000,True

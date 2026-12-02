@@ -1,0 +1,15 @@
+{
+  "evaluated_utc": "2026-12-02T13:36:16.686952+00:00",
+  "training_lock": "b3451239b799f84357adc7e3a5bef5f9bf07c719a42362efe41e4ea8c6177dec",
+  "difference_pp": -0.1736111111111111,
+  "lo95_pp": -0.8599175347222222,
+  "hi95_pp": 0.5019124348958324,
+  "superiority": false,
+  "historical_wins": 18491,
+  "ridge_decisions_matching_historical": 36864,
+  "ridge_max_abs_score_difference": 0.0,
+  "max_antisymmetry_error": 0.0,
+  "zero_contrast_score": 0.0,
+  "physical_pairs": 36864,
+  "blocks": 6144
+}

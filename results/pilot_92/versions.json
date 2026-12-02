@@ -1,0 +1,36 @@
+{
+  "python": "3.14.3",
+  "system": "Windows-11-10.0.26300-SP0",
+  "packages": {
+    "numpy": "2.5.5",
+    "pandas": "3.1.1",
+    "numba": "0.68.1",
+    "scipy": "1.18.1",
+    "pyarrow": "26.0.1"
+  },
+  "scripts_and_config": {
+    "config/data_manifest.toml": "e3e3f6749f5b4fe283617a8eeace8c7a72ca20e6fb5a8cf6f6542bfd20491ffd",
+    "results/pilot_89/protocol.json": "3fc6d710c618390a7a836d7f60ede1bb50f01aa0a1f86cd6038a6e03fe6c83a3",
+    "scripts/audit_pilot_92_structure.py": "ff3542361e783abc9e5118f80aba430e6bac91e506b3b08be17c3b8679947f27",
+    "scripts/check_pilot_47.py": "49faef017ab285e7b9bd4a643640eed7a223eb913dee3d3f1f7386f0664c753d",
+    "scripts/check_pilot_55.py": "dbb83ba6cdd9910243b88122e5848da8e15d00f086078647a24b914a92f287b9",
+    "scripts/check_referee_experiment.py": "17d06b39913339ca42d7da469fbcfd2c87ad35a66605d8516fd8c6f790e13d93",
+    "scripts/check_referee_rank.py": "e2b358ee2bbe8efe567be91c3f51ef06d1930bb163fc32fc1dcc7182a9119f9b",
+    "scripts/fit_pilot_47.py": "5eaa76195202e8d28dbad3af4e1b0226ad16b6b171f07ece19c3bfa1293f9286",
+    "scripts/pilot_05_state.py": "d82a6a20b9e2328b63eebe76e6607b7fa4ad693587f628e70a7b98566b84ab9b",
+    "scripts/plot_referee_experiment.py": "b1bb2d743853f714d460548433dbb7020d06dbd6abd0071d18dcb2a7e6334790",
+    "scripts/referee_current_check.py": "cb74cf337adf4ddffbfa21579c1bfa51ce542fd4943a3e1d72568431d5af7a30",
+    "scripts/referee_experiment.py": "0625369fdf27a4ba3998940c9a01b633710f88e6a7162e352cbd496983699e9e",
+    "scripts/referee_historical_timing.py": "1c6e1b829910523756729a47a910b0a2b2ef4774f8c3f5cfa3a633bd2ecc3124",
+    "scripts/referee_inventory.py": "6d43a68749098e1a43a622d036a834ea7156e243607ba15d7af621bea2aef181",
+    "scripts/referee_mechanism.py": "69b41be5645a5ea4d7ff5ef041ff90bc068ced4fa6c6f71a4635fa91f032adde",
+    "scripts/referee_mechanism_check.py": "96f39545af9fe2c36a4cf230874844e0e9b1bf061ec452f3a5a3ef7a852983d4",
+    "scripts/referee_mechanism_dynamics.py": "25117ca4a66cc9e350ab2dbf67ac559a3fae2588266219927a1c2d2e5a8c0d2c",
+    "scripts/referee_models.py": "f8a19ca971de6c03a682525e6ff3ef38df610fc3003956140322fb7a2b475008",
+    "scripts/referee_rank.py": "13e05e6bbf29f57fb9b09d723a1ec717a3e0fb11aba1c7b1d5d4da51d3ff7fda",
+    "scripts/replay_pilot_26.py": "a3f3dc543b39b49cee20a19cdf47d741fa7cc46c6c5fb4960250e227c401a0c9",
+    "scripts/replay_pilot_34.py": "898b93b6f62df60226f5dce70f2c1de2ab480fb700fb95a8cd53039bdcbd24ce",
+    "scripts/simulate_pilot_89.py": "515914ffe845cc648643ba2c1f614f5559f13d6d6011561e89af1e8bac4acf96",
+    "src/flygwt/lif.py": "ad5414ab665799de68dd453ba6811a4a9510b1d74b6f5681dc530606d3ff07ab"
+  }
+}

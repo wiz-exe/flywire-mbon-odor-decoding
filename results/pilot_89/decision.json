@@ -1,0 +1,28 @@
+{
+  "pilot": 89,
+  "primary_metric": "chemical_minus_spike_ba",
+  "estimate": 0.0044487847222222255,
+  "lo95": 0.0007188585069444198,
+  "hi95": 0.008151584201388843,
+  "lower_above_zero": true,
+  "blocks": 6144,
+  "presentations": 73728,
+  "donors_per_class": 36864,
+  "draws": 10000,
+  "bootstrap_seed": 2027021903,
+  "protocol": "3fc6d710c618390a7a836d7f60ede1bb50f01aa0a1f86cd6038a6e03fe6c83a3",
+  "plan": "0d77b3da91bf61031d98ea517ff10cb6479e95dfc8a5be65062cedd03793b8be",
+  "analysis_sha256": "e1d7f914cc48cb11853d58e1e9c1754f45e7116cc7cd9a3a9d5d5719ca58a3df",
+  "extraction_sha256": "dc87ed323f71b53c130eebf3db848605bee725b3e8dd1e64fa7660c4bd401eb0",
+  "files": {
+    "comparison.csv": "d8a8038026ae9203a7e46ea2caaca61ed6656690a6b612957c73cd3796674105",
+    "primary_result.csv": "d6b9d24983032475ae7ddf7d5c4b4bc31253d714a279fc0c16b595bf015b4e2d",
+    "reader_results.csv": "3cd0178b1c59e15f2b7372d6d501e1165f50c35f9f471adb224ae2ee412804d1",
+    "class_counts.csv": "cd376e68e5711ea24607a13e0c1289f85855e7f56655911fd5de15844737d41b",
+    "presentations.csv.gz": "c3f7a614b2e29ba3c0caaae7a7b6e5fb74e2c6cbee1372eefbcf95589213fa31",
+    "block_metrics.csv.gz": "8781330162c189f4c94c0ad07d0ba17d2b30d01fcb7b410544a1a2e51ceb2195",
+    "score_check.json": "bd654497081e9a144c8e8c5adc8a8a97d943a167266ab3a423014ae2827b877b",
+    "figure_2.png": "859dc620e3432feeb1fe8962a6dac13c358fbe8ec0382522b83e9878a9f1655e",
+    "figure_2.pdf": "fd8351d21c91a4c8c1d88dd46b72746a4e36e7940a928191b19c94271649b5b2"
+  }
+}

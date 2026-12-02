@@ -1,0 +1,38 @@
+{
+  "protocol": "b1ca461bccde718fa04348f05bc60567082657f608c7151b8a9f124e18213583",
+  "plan": "de826448985ed0107a75e4e55fa6415f61940bc02a661163e572c965227db7bf",
+  "fit_code": "d3f95567a4806d7d50d1f0ae6ac04ecf7cc48315946d71dad6ad80b1fd9c1fcf",
+  "reader": "9abb5aba6b5d0b39eac98ca96f7180cb6dbd2eb0b4fec8406c6c7a7b36bd06d1",
+  "training_files": {
+    "training_folds.csv": "e626affab282548bebf95a879b00368c3ff07f7a4b8a1487581de2e5ad1b615c",
+    "training_cv.csv": "c63626d065c5872c3311e5ee0285b0e652893e6fdb1c48c2ac496d472306ab95",
+    "training_scores.npz": "28d505e89dee23eb6ba378682b24fe46defd785fcbcae8f6c5d511807a3776b6",
+    "training_contrasts.npz": "537d1d389020f69ae95d8c2f6cec365f487e7018b64a82fdec5e799bd58d5e15",
+    "donor_weights.csv": "440d6fc3d29b0d2599e246748826fb3a13afe6c70f9291a2ac514656e3404213"
+  },
+  "source_files": {
+    "pilot_38/protocol.json": "a0c568848486842167457d5c7d8a8085632ee0d3cf7852e2ec3bdb00d73dd402",
+    "pilot_38/block_manifest.csv": "f667ce2e91e48f3270096f4c5960db29e8a8d21f0094e6c375f241571a2b14a6",
+    "pilot_38/targets.csv": "07e965900f4bad7b97359d623fa93091859ba3da8e5987b122c9856e7e8cda6b",
+    "pilot_38/mbons.csv": "8932052c86aec1526f58e6080e2e9a0df27478f637efff6c66fbf2d6dfc97a98",
+    "pilot_38/identity_gate.json": "e231c73b8c8e933172fda6f1b65d3ed4094fce36d9e1dd29b5676605ad01911a",
+    "pilot_38/verification.json": "9794780018793bcb0410b65e83e655e276770b9c28c666df47725f0589eda0cd",
+    "pilot_44/protocol.json": "c49b038dc8c53dc650650ebc97298a1b6e7533b1bc086be4af01466fdb4f33e0",
+    "pilot_44/target_counts.npz": "1c346a6560ac5e71becf96ff96a5c52acf1b85a8ad6506ef2f3c128a056c5238",
+    "pilot_44/trials.csv.gz": "2a33f740a057166ddda2478344d55c51c7a3edd00a9d27515f07e6ebf2cc11ab",
+    "pilot_44/score_check.json": "f9ad5ed3ec2c036a9447c7f28321fe81b2f61121db002c30a8ffbc84c4e49870",
+    "pilot_44/raw_audit.json": "d7ab15308e31ad9106da676f66ebdc4f32d2a425b242290712d5af4ab2798e68",
+    "pilot_44/verification.json": "f489ccab45724375c873b5ce7c82f3c3b318868be72dfad5ed51f13dd25d363f"
+  },
+  "training_blocks": 6144,
+  "training_pairs": 36864,
+  "mirrored_rows": 73728,
+  "fold_seed": 2027010604,
+  "folds": 6,
+  "penalty": 10.0,
+  "oof_rate": 0.5045301649305556,
+  "tolerance": 1e-10,
+  "intercept": 0.0,
+  "canonical_orientation": "physical A donor minus physical B donor",
+  "training_window": "late"
+}

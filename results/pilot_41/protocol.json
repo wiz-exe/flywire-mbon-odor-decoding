@@ -1,0 +1,51 @@
+{
+  "pilot": 41,
+  "parent": 40,
+  "materialization": 783,
+  "blocks": 1536,
+  "seed": 2027010201,
+  "donor_seed": 2027010202,
+  "bootstrap_seed": 2027010203,
+  "fold_seed": 2027010204,
+  "bootstrap_draws": 10000,
+  "decision_tolerance": 1e-10,
+  "training_lock": "f5b6d1dfd135468e4ef6e309ce3577def162f4a3e4a0b65980b2a76019a99ceb",
+  "training_folds": "98b2270eb1e5feef3114ec00f945144ecfe59dbb2d8d45fa0f3341224f8ada40",
+  "training_cv": "5c2f03bcea618828cd52f1d02091ee8e55af07f48f783cfe67f06735fc97b52d",
+  "historical_features": "4c241b6f42ca3b4747af9277fa7e0122094782f9f2d0dbee61d4812a4602aa24",
+  "learned_reader": "e934e3d9347449b6ffa0288690f5c2c6f5bc0fc3a8d162fde76028c3109e1f9c",
+  "training_blocks": 768,
+  "training_windows": 9216,
+  "penalty": 0.0001,
+  "reader": "b5bc5cd3bca0b6f4a4994a9fcba0cf1a031dab436444f59375050501fa7a32f2",
+  "correction": "9196c6e9633d2add99ba679cc7330284c372b5c4d4e551a9c95e0dfdc9c9537c",
+  "mean_sha": "27aaedfde6da9ed72ab7009ca52f8e8bb40f874c38f4ddb085cf81a316b282ae",
+  "lif_params": {
+    "dt": 0.1,
+    "v0": -52.0,
+    "v_rst": -52.0,
+    "v_th": -45.0,
+    "t_mbr": 20.0,
+    "tau": 5.0,
+    "t_rfc": 2.2,
+    "t_dly": 1.8,
+    "w_syn": 0.275,
+    "f_poi": 250.0,
+    "bg_rate": 0.0,
+    "bg_weight": 0.0
+  },
+  "windows_steps": [
+    [
+      3750,
+      5000
+    ],
+    [
+      5000,
+      6250
+    ]
+  ],
+  "delay_steps": 18,
+  "plan": "13d85beb9cb965e5a25a689156dab8c6d82c0fb28f2b2a2ffb30727b9384a0d6",
+  "primary": "both fitted-reader balanced agreement 97.5 percent lower bounds exceed 0.5",
+  "tracking": "both donor calls correct conditional on opposing A/B source calls"
+}

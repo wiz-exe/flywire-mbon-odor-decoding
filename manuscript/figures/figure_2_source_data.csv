@@ -1,0 +1,15 @@
+panel,pilot,cohort,blocks,observations,observation_unit,reader,outcome,displayed_unit,estimate_fraction,ci95_lower_fraction,ci95_upper_fraction,source
+A,48,40/41,3072,18432,same-recipient donor pairs,Pilot 48 chemical input minus Pilot 46 target spikes,paired ranking-rate difference,percentage points,0.11344401041666667,0.1028103298611111,0.12407769097222221,results/pilot_91/comparison.csv
+A,91,89,6144,36864,same-recipient donor pairs,Pilot 48 chemical input minus Pilot 46 target spikes,paired ranking-rate difference,percentage points,0.11588541666666667,0.10831705729166669,0.12348090277777778,results/pilot_91/comparison.csv
+B,90,89,6144,36864,condition-matched donor pairs,Pilot 51 chemical input,same_block,percent,0.5259060329861112,0.5206163194444444,0.5309787326388888,results/pilot_90/summary.csv
+B,90,89,6144,226455552,condition-matched donor pairs,Pilot 51 chemical input,different_block,percent,0.5081833189057781,0.5066575439294749,0.5097003063167223,results/pilot_90/summary.csv
+B,90,89,6144,36864,condition-matched donor pairs,Pilot 48 chemical input,same_block,percent,0.6174858940972222,0.6117350260416666,0.6231825086805556,results/pilot_90/summary.csv
+B,90,89,6144,226455552,condition-matched donor pairs,Pilot 48 chemical input,different_block,percent,0.5000402418925899,0.5000374440338397,0.5000429646573757,results/pilot_90/summary.csv
+C,54,36,6144,73728,single donor presentations,Source MBONs,balanced accuracy,percent,0.5638699001736112,0.5604654947916667,0.5672607421875,results/pilot_89/comparison.csv
+C,89,89,6144,73728,single donor presentations,Source MBONs,balanced accuracy,percent,0.568576388888889,0.5650902642144098,0.572021484375,results/pilot_89/comparison.csv
+C,54,36,6144,73728,single donor presentations,Chemical input,balanced accuracy,percent,0.5059678819444444,0.5039333767361112,0.5080027262369792,results/pilot_89/comparison.csv
+C,89,89,6144,73728,single donor presentations,Chemical input,balanced accuracy,percent,0.5068223741319444,0.5048010932074652,0.5088026258680556,results/pilot_89/comparison.csv
+C,54,36,6144,73728,single donor presentations,Target spikes,balanced accuracy,percent,0.49871148003472227,0.4955512152777778,0.5018039279513888,results/pilot_89/comparison.csv
+C,89,89,6144,73728,single donor presentations,Target spikes,balanced accuracy,percent,0.5023735894097222,0.49930826822916663,0.5054524739583333,results/pilot_89/comparison.csv
+C,54,36,6144,73728,single donor presentations,Chemical input minus target spikes,paired balanced-accuracy difference,percentage points,0.007256401909722226,0.0035536024305555802,0.010972764756944314,results/pilot_89/comparison.csv
+C,89,89,6144,73728,single donor presentations,Chemical input minus target spikes,paired balanced-accuracy difference,percentage points,0.0044487847222222255,0.0007188585069444198,0.008151584201388843,results/pilot_89/comparison.csv

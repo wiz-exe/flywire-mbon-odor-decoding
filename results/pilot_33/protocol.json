@@ -1,0 +1,176 @@
+{
+  "materialization": 783,
+  "annotation": "v3.2.0",
+  "lif_params": {
+    "dt": 0.1,
+    "v0": -52.0,
+    "v_rst": -52.0,
+    "v_th": -45.0,
+    "t_mbr": 20.0,
+    "tau": 5.0,
+    "t_rfc": 2.2,
+    "t_dly": 1.8,
+    "w_syn": 0.275,
+    "f_poi": 250.0,
+    "bg_rate": 0.0,
+    "bg_weight": 0.0
+  },
+  "lif_sha256": "ad5414ab665799de68dd453ba6811a4a9510b1d74b6f5681dc530606d3ff07ab",
+  "engine_sha256": "d82a6a20b9e2328b63eebe76e6607b7fa4ad693587f628e70a7b98566b84ab9b",
+  "source_sha256": {
+    "proofread_root_ids_783.npy": {
+      "url": "https://zenodo.org/records/10676866/files/proofread_root_ids_783.npy",
+      "sha256": "7c7b7e818e9232e5ab64793d52ba20574dbe9da3a6509fbc74193b0f259a01be"
+    },
+    "Connectivity_783.parquet": {
+      "url": "https://raw.githubusercontent.com/philshiu/Drosophila_brain_model/91bdd1e7dcf193f3e7ca5a8933497fcef63b7960/Connectivity_783.parquet",
+      "sha256": "efeb23fb99098e9c390f6869969b2a121a2ee92c833cfc45ecb2c1d8e1af0347"
+    },
+    "Completeness_783.csv": {
+      "url": "https://raw.githubusercontent.com/philshiu/Drosophila_brain_model/91bdd1e7dcf193f3e7ca5a8933497fcef63b7960/Completeness_783.csv",
+      "sha256": "bbb847a4cc2caaa7a16349722d220c087317b946d148d4d592d94d250617a311"
+    },
+    "Supplemental_file1_neuron_annotations.tsv": {
+      "url": "https://raw.githubusercontent.com/flyconnectome/flywire_annotations/v3.2.0/supplemental_files/Supplemental_file1_neuron_annotations.tsv",
+      "sha256": "b214970b55d2fbe0853bba536fdcb9e28730f4eb7ab06f600491df795da683cd"
+    },
+    "annotations_v1.1.0.tsv": {
+      "url": "https://raw.githubusercontent.com/flyconnectome/flywire_annotations/v1.1.0/supplemental_files/Supplemental_file1_annotations.tsv",
+      "sha256": "55c99c61eecf8db6cc36f1a684b35e4c4208afbab02197d753ccc8dc2a6e2e76"
+    },
+    "example.ipynb": {
+      "url": "https://raw.githubusercontent.com/philshiu/Drosophila_brain_model/91bdd1e7dcf193f3e7ca5a8933497fcef63b7960/example.ipynb",
+      "sha256": "1737c3043af700504c4791c4bfc02d1856bbeb0d36c469832e4b9399dfddda3a"
+    },
+    "sugarR_100Hz.parquet": {
+      "url": "https://raw.githubusercontent.com/philshiu/Drosophila_brain_model/91bdd1e7dcf193f3e7ca5a8933497fcef63b7960/results/example/sugarR_100Hz.parquet",
+      "sha256": "93722ec03c3faa5a85790d77ed16bdd7f1e38a7c847ed0bc3af3dc2e4d0c3d34"
+    }
+  },
+  "refractory_zero": [
+    "A",
+    "B",
+    "X",
+    "Y",
+    "sugar",
+    "water",
+    "LC9"
+  ],
+  "rest_ms": 250,
+  "probe_ms": 250,
+  "post_ms": 250,
+  "step_ms": 0.1,
+  "native_rate_Hz": 50,
+  "cells_per_antenna": 33,
+  "window_from_onset_ms": [
+    375,
+    625
+  ],
+  "recorded_cells": 10412,
+  "reference_durations_ms": [
+    125,
+    250,
+    375
+  ],
+  "reference_input": "paired 50 Hz master [125,500) ms",
+  "reference_odors": [
+    "A",
+    "B"
+  ],
+  "probes": [
+    "blank"
+  ],
+  "seed": 2026122701,
+  "blocks": 1536,
+  "bootstrap_seed": 2026122703,
+  "training_manifest_sha256": "dd963deca3565d59246344922031b2fe3906eda619575d890d47234458d0c052",
+  "plan_sha256": "81bf94507cfa1237eb9dbf6c89d3560e5df7aa541ce6073704ed6c004e024f57",
+  "runner_sha256": "43e2c306671296f040b7c4cefc8b51033ca06ece86141fe023931bfb4f03f302",
+  "parent_protocol_sha256": "63b7b582a5181732d2395b27bc48e5b941f26c6c537c096085204573347f4be4",
+  "anatomy_files": {
+    "sources.csv": "0cdb3df8b454fb73952da40203590793b4b16b8c4c21160a00005b98148b6e06",
+    "readout_cells.csv": "2d19442c132e5bb8490b6ff01a1037782a282363da0e54def20f4a1a5513bbc7",
+    "stimulus_motor_registry.csv": "4b335ee12a90024491e9d3f4f4c8880de210221a70c0fd9d971615f99ddd9913",
+    "edges.csv": "bc05f9602350799def70378516f0d3e2d47e9f86b9b39f14faa8b811b59b8905",
+    "anatomy.json": "8732cbf1f4b8f6b28977fc32fafbf368bf3330a47aaca396340929dd51cae2de"
+  },
+  "trials_per_block": 6,
+  "bootstrap_draws": 10000,
+  "parent_runner_sha256": "96b3024a07330d2c105d292ef6ebc93ffc69583fcdeb1d2762d91afcfcceadc2",
+  "weights_sha256": "6ca88e4925cb9bb9e67c1a1b56c4248caf7cddab14767810e995cd546c2dc1ea",
+  "training_presentations": 4608,
+  "tie_tolerance": 1e-10,
+  "parent_pilot": 32,
+  "primary": "pooled-reader same-minus-opposite adjusted pair gain positive in BOTH early and late windows",
+  "decision": "both pooled same-minus-opposite lower confidence bounds > 0",
+  "targets_sha256": "8932052c86aec1526f58e6080e2e9a0df27478f637efff6c66fbf2d6dfc97a98",
+  "reader": "single time-blind normalized-count reader, common center, 96 weights, ridge alpha=1",
+  "checkpoint_step": 3750,
+  "last_step_exclusive": 6250,
+  "intervention": "one initialization at 375 ms per replay; uninterrupted native recipient arrivals to 625 ms",
+  "identity_gate": "all chronological target spike cells and steps must match",
+  "state_components": [
+    "voltage_mV",
+    "synaptic_state_mV",
+    "remaining_refractory_steps"
+  ],
+  "crossed_factors": [
+    "input_odor",
+    "state_odor"
+  ],
+  "class_label": "input_odor",
+  "native_runner_sha256": "84fab807cddf42b2feaf5b3a54edcc93c8e0cfe67d242cd34531d632ff05efbc",
+  "donor_seed": 2026122702,
+  "donor_stop_ms": 375,
+  "donor_reuse": false,
+  "conditions": [
+    "recipient_own",
+    "donor_same",
+    "donor_opposite"
+  ],
+  "trials_per_role_per_block": 6,
+  "replays_per_block": 18,
+  "readout_windows_ms": {
+    "early": [
+      375.0,
+      500.0
+    ],
+    "late": [
+      500.0,
+      625.0
+    ]
+  },
+  "transfer_steps": [
+    3750
+  ],
+  "early_weights_sha256": "6ac83fed818a4f731c0d530eeafb8ff360969c1bb056b60f4aecd10076e98a27",
+  "training_sources": [
+    "pilot_27/raw",
+    "pilot_28/recipient"
+  ],
+  "training_blocks": 768,
+  "frozen_reader_sha256": "dc8b9d7b78a98fea617066c764f014f2b1cc63de01f9f506213ad28b26646d00",
+  "replay_identity_windows_ms": {
+    "early": [
+      375,
+      500
+    ],
+    "late": [
+      500,
+      625
+    ]
+  },
+  "training_windows_ms": {
+    "early": [
+      375.0,
+      500.0
+    ],
+    "late": [
+      500.0,
+      625.0
+    ]
+  },
+  "pooled_weights_sha256": "e23cea1224bb37e131aba69968fc156a109ddac69a46d8e5e86529e588a5cd76",
+  "training_row_weight": 0.5,
+  "simultaneous_interval": "paired block percentile bootstrap, 10000 common draws; two 97.5% Bonferroni intervals"
+}

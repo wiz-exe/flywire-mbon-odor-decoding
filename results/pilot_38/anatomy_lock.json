@@ -1,0 +1,13 @@
+{
+  "files": {
+    "mbons.csv": "8932052c86aec1526f58e6080e2e9a0df27478f637efff6c66fbf2d6dfc97a98",
+    "targets.csv": "07e965900f4bad7b97359d623fa93091859ba3da8e5987b122c9856e7e8cda6b",
+    "mbon_to_targets.csv": "80fae14bc04bec6486186171081d04085f42806c8c9f2000eefd257a88eb1475",
+    "target_inputs.csv.gz": "573307cf7147e85425a3d1715eda041e641d8a1ea1419b67e63b9e2870cac960",
+    "target_reader.npz": "859241bc8df77884ca31175437be9abf1848b76906428a4ee30483ff48f705f5",
+    "mbon_reader.npz": "e23cea1224bb37e131aba69968fc156a109ddac69a46d8e5e86529e588a5cd76"
+  },
+  "mbon_inputs": "bc05f9602350799def70378516f0d3e2d47e9f86b9b39f14faa8b811b59b8905",
+  "prior_anatomy": "7f550b1df5faa3368087fcd584f569524f09fb752a87a23c377fb55bcd9f47e2",
+  "annotation": "v3.2.0"
+}

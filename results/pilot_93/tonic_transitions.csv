@@ -1,0 +1,9 @@
+metric,estimate,lo95,hi95,blocks,n,cell_presentations,group
+silent_to_active_fraction,0.026771827980324094,0.02632197627314815,0.027212637442129633,384,11843,442368,silent_to_active
+silent_to_active_Hz_contribution,0.5601309317129629,0.5487377025462963,0.5715241608796294,384,11843,442368,silent_to_active
+active_to_silent_fraction,0.0,0.0,0.0,384,0,442368,active_to_silent
+active_to_silent_Hz_contribution,0.0,0.0,0.0,384,0,442368,active_to_silent
+silent_both_fraction,0.3318029333043984,0.3315836588541667,0.33201322202329286,384,146779,442368,silent_both
+silent_both_Hz_contribution,0.0,0.0,0.0,384,146779,442368,silent_both
+active_both_fraction,0.6414252387152778,0.6409731264467592,0.6418931749131945,384,283746,442368,active_both
+active_both_Hz_contribution,6.459563078703705,6.43478687427662,6.484664803964121,384,283746,442368,active_both

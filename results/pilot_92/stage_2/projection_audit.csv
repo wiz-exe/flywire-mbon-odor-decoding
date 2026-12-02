@@ -1,0 +1,3 @@
+source_coefficients,pairs,wins,ties,mismatched_rankings,source_only_correct,chemical_only_correct,max_abs_score_difference_vs_direct
+source,36864,22796,0,1259,646,613,0.4628606178163728
+projected,36864,22763,0,0,0,0,3.7164715749327115e-14

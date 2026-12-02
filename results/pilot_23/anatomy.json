@@ -1,0 +1,39 @@
+{
+  "network_cells": 138639,
+  "all_sources": 10405,
+  "edges": 79588,
+  "targets": 96,
+  "KC_sources": 5177,
+  "non_KC_sources": 5228,
+  "non_KC_missing_annotation": 0,
+  "non_KC_empty_cell_class": 4324,
+  "edge_categories": [
+    "kc",
+    "other_positive",
+    "other_negative",
+    "target_positive",
+    "target_negative"
+  ],
+  "edges_per_category": [
+    62261,
+    10149,
+    5835,
+    634,
+    709
+  ],
+  "unique_sources_by_category": [
+    5177,
+    3231,
+    1901,
+    52,
+    44
+  ],
+  "targets_by_category": [
+    96,
+    96,
+    96,
+    95,
+    96
+  ],
+  "autapses": 0
+}

@@ -1,0 +1,88 @@
+{
+  "plan": "ec4308401616341f95cad061ade69e6527c5c7652d3ca77b6570de1b5ff667e7",
+  "protocol": "a1f689aa724a67acaa60782f890508b492faed6cf6e4a589c6f0d8d40c05343e",
+  "code": "6df54c1cd42b9c3d9657fe7406e890df7fc003a3ea2efd03b5ad163546f5a9cb",
+  "features": "8021e7b7b3990fbf4be99c8be12f108dd88a7b9c1aa52758b2dd61e24af17eca",
+  "index": "75618db5e79e67957ec2ae383bf04d7fa12c0a6b14fd93179d370b3c2d6e7d63",
+  "pilot": 36,
+  "blocks": 6144,
+  "pairs": 36864,
+  "presentations": 73728,
+  "alignment_keys": [
+    "block",
+    "duration_ms",
+    "input_odor",
+    "condition",
+    "test_window",
+    "state_odor"
+  ],
+  "physical_order": [
+    "pilot",
+    "block",
+    "duration_ms",
+    "input_odor",
+    "state_odor"
+  ],
+  "target_emission_steps": [
+    5000,
+    6250
+  ],
+  "source_emission_steps": [
+    4982,
+    6232
+  ],
+  "source_arrival_steps": [
+    5000,
+    6250
+  ],
+  "dt_ms": 0.1,
+  "target_spike_delay_steps": 0,
+  "source_delay_steps": 18,
+  "target_units": "emitted spikes per cell",
+  "all_signed_units": "signed chemical synapse counts per target, shared recipient background retained",
+  "target_vectors_exact_with_raw_audit": 221184,
+  "target_vectors_exact_with_native": 221184,
+  "all_source_vectors_exact_with_raw_audit": 221184,
+  "common_background_pairs": 36864,
+  "aligned_source_vectors_exact_with_archive": 73728,
+  "index_join_rows": 73728,
+  "digests": {
+    "target_counts": "6cea7b6e4407135c764f0d99ebff8f70dcc4f50f4fbc64897b8aa50309bc1a7c",
+    "all_signed": "d930e9f0ae16e1c0e83aa0c14842f31256d9717a30f12a9a8ef49ece99e336a0",
+    "mbon_signed": "59f00c80053156875f42752714dbb5c9a5da8c9b3d83e2e6ddce7b01eba8c964",
+    "source_counts": "9954ee7bb0cf86df77c2fca8d631dd63dc811a5dfa5ce4ab5fb3909091e6f75a"
+  },
+  "original_target_digest": "a7f9f80df42ab9a38c13650217788380038f569811a65fd3600a0e90f9b9522b",
+  "original_source_digest": "38c63138272200120a6f56d2f6860038aa8288fd9eb7dbb3efc6fc6ead8ca649",
+  "pilot45_raw_audit": "b38d9ebdfa8a3da37158cca2c556f6d61c98839d14060209d2dcb8cfc44e18e7",
+  "pilot52_raw_audit": "61614d7bf11bd4e348c79c3d9b049757d52cd626edafed064e9d0505c93ce6a7",
+  "pilot52_extraction": "3be4bf60c530320f9eb99fbbf3e1d86265da226cd6c378c68fcd40ed3868ac7b",
+  "release_ids": "bbb847a4cc2caaa7a16349722d220c087317b946d148d4d592d94d250617a311",
+  "independence": {
+    "pilot_34": {
+      "distinct": 3072,
+      "overlap": 0,
+      "manifest": "084fcb1296fed54b53c68cda7ed941cd5012797349ae6f3fd3209da46c37d77f"
+    },
+    "pilot_35": {
+      "distinct": 3072,
+      "overlap": 0,
+      "manifest": "390e418ce5d6d837af29f8f8bed8b2dcf846d93bf866a6f17dfc9312d2d94f3c"
+    },
+    "pilot_38": {
+      "distinct": 12288,
+      "overlap": 0,
+      "manifest": "f667ce2e91e48f3270096f4c5960db29e8a8d21f0094e6c375f241571a2b14a6"
+    },
+    "pilot_40": {
+      "distinct": 3072,
+      "overlap": 0,
+      "manifest": "237a567cdfad9babd694e98978e34c22feaf2aead9d61c5bf910e87cf5b3cf9a"
+    },
+    "pilot_41": {
+      "distinct": 3072,
+      "overlap": 0,
+      "manifest": "c5128bd094a1ea141dc3e54b7d464dbe0a281addfeeebd2403ce804e63d6eef3"
+    }
+  }
+}

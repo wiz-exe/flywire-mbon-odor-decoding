@@ -1,0 +1,36 @@
+{
+  "materialization": 783,
+  "annotation": "v3.2.0",
+  "lif_params": {
+    "dt": 0.1,
+    "v0": -52.0,
+    "v_rst": -52.0,
+    "v_th": -45.0,
+    "t_mbr": 20.0,
+    "tau": 5.0,
+    "t_rfc": 2.2,
+    "t_dly": 1.8,
+    "w_syn": 0.275,
+    "f_poi": 250.0,
+    "bg_rate": 0.0,
+    "bg_weight": 0.0
+  },
+  "selection_candidates": 11439,
+  "target_cutoff_synapses": 254,
+  "candidates_at_cutoff": 2,
+  "terminal_rank": 96,
+  "code_input_sha256": {
+    "src/flygwt/lif.py": "ad5414ab665799de68dd453ba6811a4a9510b1d74b6f5681dc530606d3ff07ab",
+    "scripts/pilot_05_state.py": "d82a6a20b9e2328b63eebe76e6607b7fa4ad693587f628e70a7b98566b84ab9b",
+    "scripts/replay_pilot_26.py": "a3f3dc543b39b49cee20a19cdf47d741fa7cc46c6c5fb4960250e227c401a0c9",
+    "scripts/replay_pilot_29.py": "1ab20a8dd71a5e8fb4657e6d6d570509b855eba6091caa2a9ef198e084564ae8",
+    "scripts/replay_pilot_34.py": "898b93b6f62df60226f5dce70f2c1de2ab480fb700fb95a8cd53039bdcbd24ce",
+    "scripts/run_pilot_34.py": "c923dad78e4b7f2b0044ec0b55a8ad455be973a9435c3b9bb7fac46d88b3a404",
+    "scripts/simulate_pilot_89.py": "515914ffe845cc648643ba2c1f614f5559f13d6d6011561e89af1e8bac4acf96",
+    "scripts/fit_pilot_50.py": "9ad7122b9f885b60f84dda64b25c75a752f2eda5f0670c4765eadae295a42508",
+    "results/pilot_89/protocol.json": "3fc6d710c618390a7a836d7f60ede1bb50f01aa0a1f86cd6038a6e03fe6c83a3",
+    "results/pilot_34/anatomy_lock.json": "7f550b1df5faa3368087fcd584f569524f09fb752a87a23c377fb55bcd9f47e2",
+    "results/pilot_50/training_states.csv.gz": "e2c41c1313737179ad3cb5290a20fbb496a99f3b9c3f66cb90d5bf6541e0d1a1",
+    "results/pilot_50/thresholds.npz": "6c3a4b4fa85b29f3c417900f476c05ca3c0ff2dbadfedd18a5fee39a5f63b97d"
+  }
+}

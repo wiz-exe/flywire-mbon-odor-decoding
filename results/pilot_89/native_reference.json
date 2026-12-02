@@ -1,0 +1,11 @@
+{
+  "archived_block": 1,
+  "matching_own_trajectories": 6,
+  "matching_donor_trajectories": 12,
+  "matching_features_per_population": 12,
+  "source_pilot": 36,
+  "feature_pilot": 54,
+  "all_checkpoint_values_and_drives_exact": true,
+  "source_and_target_spikes_exact": true,
+  "runner": "515914ffe845cc648643ba2c1f614f5559f13d6d6011561e89af1e8bac4acf96"
+}

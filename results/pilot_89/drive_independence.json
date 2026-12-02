@@ -1,0 +1,17 @@
+{
+  "new_streams": 12288,
+  "historical_streams": 44544,
+  "overlap": 0,
+  "native_reference_block_matched": true,
+  "hashes": {
+    "pilot_34\\historical_drives.csv": "1097e455389efd481326106f555b03119cee32aa57e1d6d4d5026662e5834d41",
+    "pilot_34\\block_manifest.csv": "084fcb1296fed54b53c68cda7ed941cd5012797349ae6f3fd3209da46c37d77f",
+    "pilot_35\\block_manifest.csv": "390e418ce5d6d837af29f8f8bed8b2dcf846d93bf866a6f17dfc9312d2d94f3c",
+    "pilot_36\\block_manifest.csv": "e384550a4294b8d27732d79b686f9277ed083fc3eb433ea8323d8b61ef472081",
+    "pilot_38\\block_manifest.csv": "f667ce2e91e48f3270096f4c5960db29e8a8d21f0094e6c375f241571a2b14a6",
+    "pilot_40\\block_manifest.csv": "237a567cdfad9babd694e98978e34c22feaf2aead9d61c5bf910e87cf5b3cf9a",
+    "pilot_41\\block_manifest.csv": "c5128bd094a1ea141dc3e54b7d464dbe0a281addfeeebd2403ce804e63d6eef3"
+  },
+  "seeds_sha256": "7665b26f0dff8ceaf43c123c104a5fcecda9e6738e7ad86b9130ae5e3b381d84",
+  "protocol_sha256": "3fc6d710c618390a7a836d7f60ede1bb50f01aa0a1f86cd6038a6e03fe6c83a3"
+}

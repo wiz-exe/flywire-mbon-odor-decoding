@@ -1,0 +1,29 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "flygwt"
+version = "0.1.0"
+description = "Preregistered structural and dynamical tests for a Global-Neuronal-Workspace-like architecture in Drosophila connectomes"
+requires-python = ">=3.11"
+dependencies = [
+    "numpy>=2.0",
+    "scipy>=1.14",
+    "pandas>=2.2",
+    "pyarrow>=16",
+    "numba>=0.60",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=8", "networkx>=3.3", "igraph>=0.11", "matplotlib>=3.9"]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q -p no:cacheprovider"
+markers = [
+    "slow: long-running statistical tests (deselect with -m 'not slow')",
+]

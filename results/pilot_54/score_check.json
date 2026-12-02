@@ -1,0 +1,28 @@
+{
+  "plan": "ec4308401616341f95cad061ade69e6527c5c7652d3ca77b6570de1b5ff667e7",
+  "protocol": "a1f689aa724a67acaa60782f890508b492faed6cf6e4a589c6f0d8d40c05343e",
+  "extraction": "717673a288ccd900b750e755ad6dbc1de804b84bad935c72674ae37081b6efb0",
+  "code": "edeeec8ed5672095d348aa359058be25f992b3dc046607485f5a3e080dc3e23b",
+  "features": "8021e7b7b3990fbf4be99c8be12f108dd88a7b9c1aa52758b2dd61e24af17eca",
+  "index": "75618db5e79e67957ec2ae383bf04d7fa12c0a6b14fd93179d370b3c2d6e7d63",
+  "readers": {
+    "spike": "c4ac2f7823be15141e91fe4baf1e2743088949b1967557fdffe9d4b75b96a475",
+    "chemical": "06e27f7aba150172ea001b4a974fcbe67c39b08890e36193e88e245cc4d549fa",
+    "source": "d76251d2defbecd8c3a846939af14379b580ccc69defc97139cbdd2c701303fd"
+  },
+  "thresholds": "6c3a4b4fa85b29f3c417900f476c05ca3c0ff2dbadfedd18a5fee39a5f63b97d",
+  "readers_thresholds": {
+    "spike": 0.0,
+    "chemical": 0.0,
+    "source": -0.11287405051600446
+  },
+  "tolerance": 1e-10,
+  "presentations": "23939645feba10bcd7d73b898602b7e7206a8988dfff200b70eeacfe29549c43",
+  "test_states": 73728,
+  "pilot52_exact_chemical_calls": 73728,
+  "pilot52_exact_source_calls": 73728,
+  "max_raw_logit_errors": {
+    "spike": 6.765421556309548e-16,
+    "chemical": 1.94766078265296e-15
+  }
+}

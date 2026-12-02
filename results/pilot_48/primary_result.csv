@@ -1,0 +1,2 @@
+cohort,test_window,reader,duration_ms,input_odor,eligible,estimate,lo,hi,coverage,valid_bootstrap_draws,positive,negative,tied,first_higher_hit,second_higher_hit,same_hit,lower_above_zero
+pooled,late,chemical_minus_target_spikes,all,all,18432,0.11344401041666667,0.10281032986111112,0.12407769097222222,0.95,10000,,,,5679.0,3588.0,9165.0,True

@@ -1,0 +1,16 @@
+{
+  "lower_above_zero": true,
+  "blocks_per_pilot": 1536,
+  "pairs": 18432,
+  "bootstrap_seed": 2027010803,
+  "draws": 10000,
+  "coverage": 0.95,
+  "analysis": "4cee5315484460c7588d37015d2a65dec63099570d5305ba55cf0765e57f248c",
+  "protocol": "fb3c0c9c764290b81772e67709f7ca770c30699a9d77951597517b1f927f90cd",
+  "training_lock": "028cd6e62c9ded1deeaef61bf5ffa30fca189905c5918a974d40ece855a0f570",
+  "score_check": "58345ed0957864b3af97da8da0c010872f0a924eb12ca3976f414238d5dfa991",
+  "primary": "7f23384069a59ef0748bc7efa032f31dbf213899848b16df2b20e00cd0b54b2d",
+  "rates": "2b1c3b48884133e8cdcf13fb01452832669e19500af9e555f47754eb07e85e0e",
+  "paired": "9f279880fc66b85a925b43ccf1dd04044ec344c2bdc6246c47e957fb17f58aa3",
+  "block_counts": "39325b6f655ab216a7a329ca232f178447d2f28fb050d2d4c0bc103afe4e5698"
+}

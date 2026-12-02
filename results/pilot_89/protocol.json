@@ -1,0 +1,146 @@
+{
+  "materialization": 783,
+  "training_pilot": 38,
+  "blocks": 6144,
+  "test_blocks": 6144,
+  "blocks_per_pilot": 6144,
+  "test_pairs": 36864,
+  "test_presentations": 73728,
+  "features": 96,
+  "dt_ms": 0.1,
+  "source_delay_steps": 18,
+  "target_delay_steps": 0,
+  "target_emission_shift_steps": 0,
+  "windows_steps": [
+    [
+      5000,
+      6250
+    ]
+  ],
+  "primary_window": "late",
+  "difference_tolerance": 1e-10,
+  "threshold_tolerance": 1e-10,
+  "probability_cutoff": 0.5,
+  "logit_cutoff": 0.0,
+  "bootstrap_draws": 10000,
+  "primary_coverage": 0.95,
+  "secondary_coverage": 0.95,
+  "primary_metric": "chemical_minus_spike_ba",
+  "frozen_chemical_reader_pilot": 51,
+  "frozen_spike_reader_pilot": 53,
+  "source_weights_pilot": 49,
+  "source_threshold_pilot": 50,
+  "pilot": 89,
+  "parent_pilot": 54,
+  "test_pilot": 89,
+  "test_pilots": [
+    89
+  ],
+  "seed": 2027021901,
+  "recipient_seed": 2027021901,
+  "donor_seed": 2027021902,
+  "bootstrap_seed": 2027021903,
+  "durations_ms": [
+    125,
+    250,
+    375
+  ],
+  "recipient_odors": [
+    "A",
+    "B"
+  ],
+  "donor_odors": [
+    "A",
+    "B"
+  ],
+  "transfer_ms": 375,
+  "primary": "balanced single-presentation accuracy of Pilot 51 full chemical minus Pilot 53 emitted spikes; lower two-sided paired whole-block 95% percentile confidence bound strictly above zero",
+  "secondary": [
+    "chemical_ba",
+    "spike_ba",
+    "source_ba",
+    "chemical_minus_source_ba",
+    "spike_minus_source_ba",
+    "class-specific recalls"
+  ],
+  "decision_thresholds": {
+    "spike": 0.0,
+    "chemical": 0.0,
+    "source": -0.11287405051600446
+  },
+  "source_sha256": {
+    "proofread_root_ids_783.npy": {
+      "url": "https://zenodo.org/records/10676866/files/proofread_root_ids_783.npy",
+      "sha256": "7c7b7e818e9232e5ab64793d52ba20574dbe9da3a6509fbc74193b0f259a01be"
+    },
+    "Connectivity_783.parquet": {
+      "url": "https://raw.githubusercontent.com/philshiu/Drosophila_brain_model/91bdd1e7dcf193f3e7ca5a8933497fcef63b7960/Connectivity_783.parquet",
+      "sha256": "efeb23fb99098e9c390f6869969b2a121a2ee92c833cfc45ecb2c1d8e1af0347"
+    },
+    "Completeness_783.csv": {
+      "url": "https://raw.githubusercontent.com/philshiu/Drosophila_brain_model/91bdd1e7dcf193f3e7ca5a8933497fcef63b7960/Completeness_783.csv",
+      "sha256": "bbb847a4cc2caaa7a16349722d220c087317b946d148d4d592d94d250617a311"
+    },
+    "Supplemental_file1_neuron_annotations.tsv": {
+      "url": "https://raw.githubusercontent.com/flyconnectome/flywire_annotations/v3.2.0/supplemental_files/Supplemental_file1_neuron_annotations.tsv",
+      "sha256": "b214970b55d2fbe0853bba536fdcb9e28730f4eb7ab06f600491df795da683cd"
+    },
+    "annotations_v1.1.0.tsv": {
+      "url": "https://raw.githubusercontent.com/flyconnectome/flywire_annotations/v1.1.0/supplemental_files/Supplemental_file1_annotations.tsv",
+      "sha256": "55c99c61eecf8db6cc36f1a684b35e4c4208afbab02197d753ccc8dc2a6e2e76"
+    },
+    "example.ipynb": {
+      "url": "https://raw.githubusercontent.com/philshiu/Drosophila_brain_model/91bdd1e7dcf193f3e7ca5a8933497fcef63b7960/example.ipynb",
+      "sha256": "1737c3043af700504c4791c4bfc02d1856bbeb0d36c469832e4b9399dfddda3a"
+    },
+    "sugarR_100Hz.parquet": {
+      "url": "https://raw.githubusercontent.com/philshiu/Drosophila_brain_model/91bdd1e7dcf193f3e7ca5a8933497fcef63b7960/results/example/sugarR_100Hz.parquet",
+      "sha256": "93722ec03c3faa5a85790d77ed16bdd7f1e38a7c847ed0bc3af3dc2e4d0c3d34"
+    }
+  },
+  "lif_params": {
+    "dt": 0.1,
+    "v0": -52.0,
+    "v_rst": -52.0,
+    "v_th": -45.0,
+    "t_mbr": 20.0,
+    "tau": 5.0,
+    "t_rfc": 2.2,
+    "t_dly": 1.8,
+    "w_syn": 0.275,
+    "f_poi": 250.0,
+    "bg_rate": 0.0,
+    "bg_weight": 0.0
+  },
+  "engine_sha256": "d82a6a20b9e2328b63eebe76e6607b7fa4ad693587f628e70a7b98566b84ab9b",
+  "lif_sha256": "ad5414ab665799de68dd453ba6811a4a9510b1d74b6f5681dc530606d3ff07ab",
+  "source_files": {
+    "pilot_36/mbons.csv": "8932052c86aec1526f58e6080e2e9a0df27478f637efff6c66fbf2d6dfc97a98",
+    "pilot_36/targets.csv": "07e965900f4bad7b97359d623fa93091859ba3da8e5987b122c9856e7e8cda6b",
+    "pilot_36/mbon_to_targets.csv": "80fae14bc04bec6486186171081d04085f42806c8c9f2000eefd257a88eb1475",
+    "pilot_36/target_inputs.csv.gz": "573307cf7147e85425a3d1715eda041e641d8a1ea1419b67e63b9e2870cac960",
+    "pilot_36/anatomy_lock.json": "1c23027a68f03fa19431321e195ff13d6a0f9c5385196794c40261ce67f3b209",
+    "pilot_36/protocol.json": "af0fc22175a1ea619b144f275b7b9fb2ab89fcbb0f79f4bfec937207704fbb66",
+    "pilot_49/source_reader.npz": "d76251d2defbecd8c3a846939af14379b580ccc69defc97139cbdd2c701303fd",
+    "pilot_49/training_lock.json": "237192917941dd22aa0acc68717b610049ea1f70eb491734d8748c050e32ad0f",
+    "pilot_50/thresholds.npz": "6c3a4b4fa85b29f3c417900f476c05ca3c0ff2dbadfedd18a5fee39a5f63b97d",
+    "pilot_50/training_lock.json": "a685d8501a5c0ab1b2aec1a239db4203a3019ddb3feeab17d4166ccb79b5b1a1",
+    "pilot_51/logistic_reader.npz": "06e27f7aba150172ea001b4a974fcbe67c39b08890e36193e88e245cc4d549fa",
+    "pilot_51/training_lock.json": "f1eae43341cb84a01a2fd445edf8a7ddc78dfeb320f6c0aa33b99eb67717bb98",
+    "pilot_53/logistic_reader.npz": "c4ac2f7823be15141e91fe4baf1e2743088949b1967557fdffe9d4b75b96a475",
+    "pilot_53/training_lock.json": "6c7f12962b790d01a03f569caf23e3d7f6d8eab37984ff8713e91b4616cc855d"
+  },
+  "plan": "0d77b3da91bf61031d98ea517ff10cb6479e95dfc8a5be65062cedd03793b8be",
+  "seeds_sha256": "7665b26f0dff8ceaf43c123c104a5fcecda9e6738e7ad86b9130ae5e3b381d84",
+  "seed_audit_sha256": "8cb2e585bb3661503fc1f16d212e9d0bd451e5cc65fd8cb464312de7f622420f",
+  "predecessor_protocol_sha256": "a1f689aa724a67acaa60782f890508b492faed6cf6e4a589c6f0d8d40c05343e",
+  "preparation_sha256": "9c5a421737da0d34e94f0e8536ddbd84f120d76d902545a5246d87614edcf121",
+  "bootstrap_unit": "whole paired recipient/donor block",
+  "quantiles": [
+    0.025,
+    0.975
+  ],
+  "threshold_credit": 0.5,
+  "positive_class": "physical donor A",
+  "reader_refit": false
+}

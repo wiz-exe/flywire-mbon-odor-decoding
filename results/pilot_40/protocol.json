@@ -1,0 +1,53 @@
+{
+  "pilot": 40,
+  "parent": 39,
+  "materialization": 783,
+  "seed": 2027010101,
+  "donor_seed": 2027010102,
+  "bootstrap_seed": 2027010103,
+  "bootstrap_draws": 10000,
+  "blocks": 1536,
+  "training_lock": "1a20f6479a3f35f27a6950d352da20fecbeea702b03118ede2ba7c6f2959e4af",
+  "training_identity": "c28b5e3e84ba744789f16452313dc8dc4404b32d738cc11c8f3d1b0127820b6e",
+  "mean_sha": "27aaedfde6da9ed72ab7009ca52f8e8bb40f874c38f4ddb085cf81a316b282ae",
+  "training_inputs": "d53044a334074a0c087617479ffc751357dfff889fd33e821482776b1b61dee4",
+  "fit": "c078758fc627862ecb6947875d650cad82e76cbcebc257eea1b568d2e894f460",
+  "label_independent_shared_mean": true,
+  "training_presentations": 4608,
+  "training_windows": 9216,
+  "plan": "104135996686dbf3f3692f4b7e1e5499e3b07937f195970571478cded49f7f3b",
+  "arms": [
+    "mbon",
+    "all_inputs",
+    "centered"
+  ],
+  "primary": "both centered balanced agreement 97.5% lower limits exceed 0.5",
+  "reader": "b5bc5cd3bca0b6f4a4994a9fcba0cf1a031dab436444f59375050501fa7a32f2",
+  "correction": "9196c6e9633d2add99ba679cc7330284c372b5c4d4e551a9c95e0dfdc9c9537c",
+  "decision_tolerance": 1e-10,
+  "lif_params": {
+    "dt": 0.1,
+    "v0": -52.0,
+    "v_rst": -52.0,
+    "v_th": -45.0,
+    "t_mbr": 20.0,
+    "tau": 5.0,
+    "t_rfc": 2.2,
+    "t_dly": 1.8,
+    "w_syn": 0.275,
+    "f_poi": 250.0,
+    "bg_rate": 0.0,
+    "bg_weight": 0.0
+  },
+  "windows_steps": [
+    [
+      3750,
+      5000
+    ],
+    [
+      5000,
+      6250
+    ]
+  ],
+  "delay_steps": 18
+}
