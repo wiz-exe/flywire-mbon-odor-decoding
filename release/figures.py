@@ -34,7 +34,7 @@ def figure1():
     ax.text(.5,.97,"Bağımsız tam ağ simülasyonları",ha="center",weight="bold",fontsize=15)
     box(.23,.78,"Donör\nA veya B sonrası 96 MBON’un durumu")
     box(.77,.78,"Alıcı\nAlıcıya ait kayıtlı sinaptik olaylar")
-    box(.5,.49,"375 ms · Durum aktarımı ve kontrollü yeniden oynatma\nHer iki kol aynı alıcı geçmişinden ve bekleyen olay kuyruğundan başlar.\nMBON dışı hedef girdileri iki kolda ortaktır.")
+    box(.5,.49,"375 ms · Durum aktarımı ve kontrollü yeniden oynatma\nMBON durumları donörden alınır. Alıcının kayıtlı girdileri zaman sırasıyla verilir.\nMBON dışı hedef girdileri iki kolda ortaktır.")
     for x in (.23,.77):
         ax.annotate("",xy=(.41 if x<.5 else .59,.60),xytext=(x,.69),arrowprops=dict(arrowstyle="->",color=SLATE))
     ax.annotate("",xy=(.5,.31),xytext=(.5,.39),arrowprops=dict(arrowstyle="->",color=SLATE))
@@ -45,9 +45,9 @@ def figure1():
     output(fig,1)
 
 
-def points(ax,x,y,lo,hi,color,marker,caption):
+def points(ax,x,y,lo,hi,color,marker,caption,offset=8):
     ax.errorbar(x,y,xerr=[[max(0,x-lo)],[max(0,hi-x)]],fmt=marker,color=color,ms=6,capsize=3)
-    ax.annotate(caption,(x,y),xytext=(0,8),textcoords="offset points",ha="center",fontsize=8,color=color)
+    ax.annotate(caption.replace(".",","),(x,y),xytext=(0,offset),textcoords="offset points",ha="center",fontsize=8,color=color)
 
 
 def figure2():
@@ -68,8 +68,11 @@ def figure2():
     axs[0,1].legend(fontsize=8,loc="lower right")
     for j,p in enumerate(c[:6]):
         x,l,h=p.plotted; d=j%2
-        points(axs[1,0],x,2-j//2+(.12 if d==1 else -.12),l,h,[PURPLE,TEAL][d],["s","o"][d],f"{x:.2f}")
+        points(axs[1,0],x,2-j//2+(.15 if d==1 else -.15),l,h,[PURPLE,TEAL][d],["s","o"][d],f"{x:.2f}",offset=6 if d else -12)
     axs[1,0].set(yticks=[2,1,0],yticklabels=["Kaynak MBON","Kimyasal girdi","Hedef ateşlemesi"],xlabel="Dengeli doğruluk (%)",ylim=(-.55,2.6),xlim=(48.6,58))
+    for color,marker,label in [(PURPLE,"s","İlk kohort"),(TEAL,"o","Yeni kohort")]:
+        axs[1,0].plot([],[],color=color,marker=marker,ls="",label=label)
+    axs[1,0].legend(loc="lower right",fontsize=8)
     for j,p in enumerate(c[6:]):
         x,l,h=p.plotted;points(axs[1,1],x,1-j,l,h,[PURPLE,TEAL][j],["s","o"][j],f"{x:+.3f}")
     axs[1,1].set(yticks=[1,0],yticklabels=["İlk kohort","Yeni kohort"],xlabel="Dengeli doğruluk farkı (yüzde puan)",ylim=(-.5,1.55),xlim=(-.06,1.24))
@@ -91,14 +94,14 @@ def figure3():
     fig,(a,b)=plt.subplots(2,1,figsize=(9.4,5.1),height_ratios=[.7,2],layout="constrained")
     a.axis("off")
     a.set_title("A   Donör değiştiğinde ateşleme sayısı değişen hedefler",loc="left",weight="bold",fontsize=13)
-    a.text(0,.32,f"%{100*n/d.size:.2f}",color=TEAL,fontsize=23,weight="bold",transform=a.transAxes)
-    a.text(.31,.35,f"{n:,} / {d.size:,} hücre–çifti\n6.144 blok, %95 GA %{100*p.lo95:.2f}–{100*p.hi95:.2f}",transform=a.transAxes)
+    a.text(0,.32,f"%{100*n/d.size:.2f}".replace(".",","),color=TEAL,fontsize=23,weight="bold",transform=a.transAxes)
+    a.text(.31,.35,f"{n:,} / {d.size:,} hücre–çifti".replace(",",".")+ "\n6.144 blok, %95 GA " + f"%{100*p.lo95:.2f}–{100*p.hi95:.2f}".replace(".",","),transform=a.transAxes)
     b.set_title("B   Ateşleme zamanları kaydedilen 16 blok",loc="left",weight="bold",fontsize=13)
     y=np.arange(4)[::-1]; perc=counts*100/counts.sum()
     b.barh(y,perc,color=[SLATE,SLATE,SLATE,TEAL],height=.52)
     b.set(yticks=y,yticklabels=["İki kolda da sessiz","Pozitif sayı ve zamanlar aynı","Sayı aynı, zamanlar farklı","Sayılar farklı"],xlim=(0,47),xlabel="Hücre–çiftlerinin yüzdesi")
     for yv,v,k in zip(y,perc,counts):
-        b.text(v+.5,yv,f"{v:.2f}%  ({k:,})",va="center",fontsize=9)
+        b.text(v+.5,yv,f"%{v:.2f}".replace(".",",")+f"  ({k:,})".replace(",","."),va="center",fontsize=9)
     output(fig,3)
 
 
@@ -116,7 +119,7 @@ def figure4():
     a.set(yticks=[1,0],yticklabels=["Beş 25 ms dilim eksi\n125 ms toplam sayım","+5 mV eksi\nsıfır sürüş"],ylim=(-.5,1.6),xlabel="Eşlenmiş fark ve %95 GA (yüzde puan)")
     b.axis("off");b.set_title("B   96 hedef nöronda ortalama ateşleme hızı",loc="left",weight="bold")
     for x,title,value in [(0,"Sıfır sürüş",f"{allstats.loc['mean_spikes_Hz_0mV_375ms','estimate']:.2f} Hz"),(.32,"+5 mV sürüş",f"{allstats.loc['mean_spikes_Hz_5mV_500ms','estimate']:.2f} Hz"),(.60,"Eşlenmiş artış ve %95 GA",f"{hz.estimate:+.3f} Hz [{hz.lo95:+.3f}, {hz.hi95:+.3f}]")]:
-        b.text(x,.67,title,transform=b.transAxes,fontsize=10);b.text(x,.29,value,transform=b.transAxes,fontsize=11,color=TEAL)
+        b.text(x,.67,title,transform=b.transAxes,fontsize=10);b.text(x,.29,value.replace(".",","),transform=b.transAxes,fontsize=11,color=TEAL)
     output(fig,4)
 
 
