@@ -1,0 +1,9 @@
+population,group,targets,affected,n,population_hz_contribution
+other67,active_both,67,67,283746,6.459563078703704
+other67,active_to_silent,67,0,0,0.0
+other67,silent_both,67,7,13147,0.0
+other67,silent_to_active,67,11,11843,0.560130931712963
+silent29,active_both,29,0,0,0.0
+silent29,active_to_silent,29,0,0,0.0
+silent29,silent_both,29,29,133632,0.0
+silent29,silent_to_active,29,0,0,0.0

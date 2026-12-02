@@ -1,0 +1,13 @@
+{
+  "verified_utc": "2026-12-02T13:37:18.0836040Z",
+  "training_lock_sha256": "b3451239b799f84357adc7e3a5bef5f9bf07c719a42362efe41e4ea8c6177dec",
+  "arrays_compared_exactly": [
+    "frozen_readers.npz",
+    "oof_scores.npz"
+  ],
+  "tables_compared": [
+    "optimizer.csv",
+    "training_cv.csv",
+    "loss_curves.csv"
+  ]
+}

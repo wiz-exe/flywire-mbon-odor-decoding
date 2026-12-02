@@ -1,0 +1,40 @@
+{
+  "protocol": "a876fc550753c3843eb15b4515d8e32c3bab5e75a1aed5e91a19a32139a91f18",
+  "plan": "245939df9e34fe09a0fb34ede0526e18ab227dff4a8eb2ecf0790f2033c22b0b",
+  "fit_code": "a35000437cb3fe9a7ccd10a9a7323985861a2a9e51b29b6e8d77ff17061d0610",
+  "training_files": {
+    "training_bins.npz": "e53ea3d34ecf9cb1d46e3e712329dc9eda1a25f36e2ec4c4c98a5ccd16c4d1f6",
+    "training_index.csv.gz": "c63db38d3ed755ff2db8a76839e59a33ae71d3578e6779bc396566871d248061",
+    "training_extraction.json": "abae5d6b972dd54b10ba6158c6a6fe72e46f021180adcb365e97e74f5daeb1f1",
+    "training_folds.csv": "e626affab282548bebf95a879b00368c3ff07f7a4b8a1487581de2e5ad1b615c",
+    "training_cv.csv": "4f7c4f9b0285ad71cb30b617203c4351abcf5e8dc8cea901388c8e3ebd4579a2",
+    "training_scores.npz": "df66b596ff0784814faf519977fa2ae323f4b44860baf5e1dbdabebc56d9f4da",
+    "logistic_weights.csv": "2cb776b3f4c2f751a86f4386dceb608d6dff5688dddb3f032b3c6d5ffd5a41d6",
+    "optimization.csv": "4ba9037f4b87907146d650a5b99add2ea61aa81991daec24a7fe593d421c3423"
+  },
+  "reader": "8fb04e0e266d045b1dbe25817e9339eb7517d150c2c9852f4e98aa2cfbeea2d8",
+  "baseline_fit_code": "67762b0b379001816124ee47f3e626c7ca54aa72daab0288e7c0cb7bdc9cc8c8",
+  "fold_source": "e626affab282548bebf95a879b00368c3ff07f7a4b8a1487581de2e5ad1b615c",
+  "training_blocks": 6144,
+  "training_states": 73728,
+  "donor_A": 36864,
+  "donor_B": 36864,
+  "penalty": 0.01,
+  "oof_balanced": 0.5019395616319444,
+  "logit_threshold": 0.0,
+  "logit_tolerance": 1e-10,
+  "gradient_tolerance": 5e-14,
+  "max_abs_gradient": 3.254211136671792e-14,
+  "intercept_penalized": false,
+  "positive_class": "physical donor A",
+  "features": 480,
+  "feature_order": "time bin, then target in original v783 order",
+  "bin_edges_ms": [
+    500,
+    525,
+    550,
+    575,
+    600,
+    625
+  ]
+}

@@ -1,0 +1,7 @@
+{
+  "unique_test_streams": 768,
+  "historical_distinct": 58584,
+  "overlap": 0,
+  "includes_training_and_calibration": true,
+  "plan_sha256": "e835be4958de2175c4fc0c517d63179f46336e52b3d336c754fad6f9f72d7c02"
+}

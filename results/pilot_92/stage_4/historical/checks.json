@@ -1,0 +1,28 @@
+{
+  "pilot47_scores": 4423680,
+  "pilot47_intervals": 35,
+  "pilot47_permutation_intervals": 120,
+  "pilot47_max_absolute_score_error": 5.273559366969494e-16,
+  "pilot47_primary_lower_positive": false,
+  "pilot55_scores": 4423680,
+  "pilot55_intervals": 231,
+  "pilot55_primary_lower_positive": false,
+  "known_inputs": {
+    "pilot_47/rates.csv": "e1ee61319efa7e92ca231035a541158ff2541ab65925c6515e0dce37059e7349",
+    "pilot_47/test_bins.npz": "6d50629b803c0d937cb42de293c1ca51caa39500c2b22fa5d16b2404b26dc352",
+    "pilot_47/decision.json": "6ed1ba464ff017a956d0a31911d9548ae9616c36bd1dccd2bf3eb94a773fe510",
+    "pilot_47/training_lock.json": "f4581eab6ec5d7124e0f7c785ee4b9d98e5a64af5e5dd22123bbf927979a824c",
+    "pilot_47/primary_result.csv": "640fed52cb77d5c592f386dcee7e1bc83675c64cbdedede0fa8ab3a06fc2667a",
+    "pilot_55/test_rates.csv": "3b0fc32ea1192889484725f064f8135f3a7050e1b535028a019daea3c0cf03ba",
+    "pilot_55/test_bins.npz": "3d3a198182ed756c77ce1e73e4a4797f90f877ee990b5486afe0d69a06888c2c",
+    "pilot_55/decision.json": "c68def597d7a2f247a3a9e88d1f70e8b5810f6d78632b8a73b54c13b5cecb042",
+    "pilot_55/training_lock.json": "a25fd675d9c74e25dded2010912519e0bf656fc7d5f245549d2efd1a92031700",
+    "pilot_55/primary_result.csv": "921053ccaca6a8d375b9ea1a1da7ca0e6a5291a120087aecd85a1ff9444738eb"
+  },
+  "plan": "5d9235f9ce91d63717049794e8f86e02972f0692dfbce0cf8ad61c9d5ef1c881",
+  "script": "1c6e1b829910523756729a47a910b0a2b2ef4774f8c3f5cfa3a633bd2ecc3124",
+  "original_check_scripts": {
+    "47": "49faef017ab285e7b9bd4a643640eed7a223eb913dee3d3f1f7386f0664c753d",
+    "55": "dbb83ba6cdd9910243b88122e5848da8e15d00f086078647a24b914a92f287b9"
+  }
+}

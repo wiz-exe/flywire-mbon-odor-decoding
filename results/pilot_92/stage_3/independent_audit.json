@@ -1,0 +1,19 @@
+{
+  "raw_blocks": [
+    2,
+    2049,
+    4096,
+    6144
+  ],
+  "edgewise_presentations": 48,
+  "direct_edge_sum_channels": [
+    "positive edge transmissions",
+    "negative edge transmissions",
+    "positive absolute synapses",
+    "negative absolute synapses"
+  ],
+  "code_sha256": "96f39545af9fe2c36a4cf230874844e0e9b1bf061ec452f3a5a3ef7a852983d4",
+  "counts_code_sha256": "69b41be5645a5ea4d7ff5ef041ff90bc068ced4fa6c6f71a4635fa91f032adde",
+  "trajectory_code_sha256": "25117ca4a66cc9e350ab2dbf67ac559a3fae2588266219927a1c2d2e5a8c0d2c",
+  "stage3_plan_sha256": "2d67b2e277a4ac81edcbb6329bdc08010c2c8062afe45a5f8327d0652a2acb29"
+}
