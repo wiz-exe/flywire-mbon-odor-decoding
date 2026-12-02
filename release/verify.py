@@ -15,14 +15,19 @@ def main(doc):
     provenance=read(ref/'provenance.json')
     for image in provenance['images']:
         assert sha(ref/f"figure_{image['figure']}.png")==image['sha256']
+    corrected_ref=ROOT/'manuscript/corrected'
+    edition=read(corrected_ref/'provenance.json')
+    corrected=doc is None or sha(doc)==edition['manuscript_sha256']
+    assert sha(corrected_ref/'figure_2.png')==next(i['sha256'] for i in edition['images'] if str(i['figure'])=='2')
     if doc:
+        if corrected: provenance=edition
         assert sha(doc)==provenance['manuscript_sha256']
         with ZipFile(doc) as z:
             for img in provenance['images']:
                 assert hashlib.sha256(z.read(img['member'])).hexdigest()==img['sha256']
             body=ET.fromstring(z.read('word/document.xml'))
             text=' '.join(t.text or '' for t in body.findall('.//{*}t'))
-            for s in ['+0,445','+11,75','+1,77','−0,78','−2,47','1.057.469','827.020','230.449','2.977','2.796']:
+            for s in ['+0,445','+11,745' if corrected else '+11,75','+1,77','−0,78','−2,47','1.057.469','827.020','230.449','2.977','2.796']:
                 assert s in text,s
     rows=[]
     def check(location,measure,actual,printed,expected='pass'):
@@ -42,16 +47,17 @@ def main(doc):
         for field,want in zip(['estimate','lo95','hi95'],vals):
             check('2A',f'{cohort} {field} pp',100*a.loc[cohort,field],want)
     b=pd.read_csv(R/'pilot_90/summary.csv').query("duration_ms=='all'").set_index(['reader','metric'])
-    for reader,same,cross,gain,bodygain in [('pilot51','52.59','50.82','1.772','1.77'),('pilot48','61.75','50.00','11.745','11.75')]:
+    for reader,same,cross,gain,bodygain in [('pilot51','52.59','50.82','1.772','1.77'),('pilot48','61.75','50.00','11.745','11.745' if corrected else '11.75')]:
         for key,want in [('same_block',same),('different_block',cross),('pairing_gain',gain)]:
             check('2B',reader+' '+key,100*b.loc[(reader,key),'estimate'],want)
-        check('2B manuscript prose',reader+' gain, two decimals',100*b.loc[(reader,'pairing_gain'),'estimate'],bodygain,
-              'rounding discrepancy' if reader=='pilot48' else 'pass')
+        check('2B manuscript prose',reader+' gain at printed precision',100*b.loc[(reader,'pairing_gain'),'estimate'],bodygain,
+              'rounding discrepancy' if reader=='pilot48' and not corrected else 'pass')
     c=pd.read_csv(R/'pilot_89/comparison.csv').set_index('pilot')
     for cohort,vals in [(54,['56.39','50.60','49.87','0.726','0.355','1.097']),(89,['56.86','50.68','50.24','0.445','0.072','0.815'])]:
         for field,want in zip(['source_ba','chemical_ba','spike_ba','chemical_minus_spike_ba','primary_lo95','primary_hi95'],vals):
             check('2C',f'{cohort} {field}',100*c.loc[cohort,field],want)
-    check('2C embedded label','confirmation difference, two decimals',100*c.loc[89,'chemical_minus_spike_ba'],'0.45','rounding discrepancy')
+    check('2C embedded label','confirmation difference at printed precision',100*c.loc[89,'chemical_minus_spike_ba'],
+          '0.445' if corrected else '0.45','pass' if corrected else 'rounding discrepancy')
     p=pd.read_csv(R/'pilot_91/donor_pairs.csv.gz')
     for key,expected in [('chemical_hit','22763'),('target_spikes_hit','18491')]:
         check('2A',key,p[key].sum(),expected)

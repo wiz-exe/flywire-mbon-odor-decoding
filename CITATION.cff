@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "Please cite this repository when using the code, figures, reader weights or results."
+title: "Odor decoding after open-loop MBON state transfer in the FlyWire connectome"
+type: software
+authors:
+  - given-names: "Mehmet Çınar"
+    family-names: "Özcan"
+    orcid: "https://orcid.org/0009-0006-0482-7867"
+repository-code: "https://github.com/wiz-exe/flywire-mbon-odor-decoding"
+license: CC-BY-4.0

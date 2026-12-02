@@ -1,6 +1,6 @@
 # Verification against the supplied manuscript
 
-The archived readout effects were reproduced. We compared 70 numeric entries with their printed values in the supplied Turkish paper. Sixty-eight agree at the displayed precision. Two two-decimal displays require an editorial rounding correction. The [line-by-line comparison](paper_comparison.csv) records the printed value, unrounded estimate, direct rounding and status.
+The corrected manuscript agrees with all 70 numeric checks at its printed precision. The original submission had 68 matches and two discrepancies caused by rounding. The audit for each edition is preserved. [Corrected edition](corrected_paper_comparison.csv) · [Original submission](paper_comparison.csv)
 
 | Manuscript result | Reproduced estimate | 95% interval | Comparison unit |
 |---|---:|---:|---|
@@ -18,11 +18,11 @@ The archived readout effects were reproduced. We compared 70 numeric entries wit
 
 BA denotes balanced accuracy. A percentage-point difference is labelled pp. Figure 2B intervals above are the archived whole-block intervals. Its point estimates were independently recovered from raw source events and frozen coefficients. For Figure 2C and Figure 4 both the point estimates and paired intervals were recalculated. The 16 dense blocks in Figure 3B contained 3,272 double-silent pairs, 171 pairs with identical positive counts and times, 2,977 with equal counts but different times, and 2,796 with different counts, totalling 9,216.
 
-## Two printed values to reconcile
+## Two corrected displays in the original submission
 
 - **Figure 2B, prose.** The raw pairing gain of the pair-trained chemical reader is +11.7445652205 pp. The manuscript gives +11.75 pp at two decimals. Direct rounding gives +11.74 pp, or +11.745 pp at three decimals.
 - **Figure 2C, embedded label.** The raw confirmation difference is +0.4448784722 pp. The embedded figure gives +0.45 pp. Direct rounding gives +0.44 pp, or +0.445 pp at three decimals. The main three-decimal effect and its interval agree.
-- Both printed labels are consistent with first rounding to three decimals and then rounding again. Use the three-decimal values to keep the prose and artwork consistent. The supplied Word manuscript was retained as received.
+- The corrected manuscript uses +11.745 pp in the text and panel B and +0.445 pp in panel C. The original embedded artwork and the [corrected Figure 2](../manuscript/corrected/figure_2.png) are available separately.
 
 ## What was rerun
 
@@ -42,4 +42,4 @@ The full fresh 6,144-block acquisition and training of new reader weights were o
 
 ## Interpretation and publication status
 
-The matched ranking advantage concerns two presentations of the same recipient. Under a fixed threshold on one presentation, the confirmation cohort showed a much smaller +0.445 pp difference. Pilots 89–91 share the same blocks, and the chemical reader’s 22,763 wins were already known when the target-spike comparison was specified. Public author credit and the reuse license for the project's own work await approval. The upstream source terms and external data requirements are listed in [DATA_SOURCES.md](../DATA_SOURCES.md).
+The matched ranking advantage concerns two presentations of the same recipient. Under a fixed threshold on one presentation, the confirmation cohort showed a much smaller +0.445 pp difference. Pilots 89–91 share the same blocks, and the chemical reader’s 22,763 wins were already known when the target-spike comparison was specified. The upstream source terms and external data requirements are listed in [DATA_SOURCES.md](../DATA_SOURCES.md).

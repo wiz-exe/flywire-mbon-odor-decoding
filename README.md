@@ -1,5 +1,7 @@
 # Odor decoding after open-loop MBON state transfer in the FlyWire connectome
 
+Mehmet Çınar Özcan · [ORCID 0009-0006-0482-7867](https://orcid.org/0009-0006-0482-7867)
+
 Can the identity of an earlier donor odor still be read from the inputs and spikes of downstream neurons? This repository accompanies the Turkish manuscript on open-loop state transfer in the *Drosophila* FlyWire v783 model. It contains the frozen readers, the data behind Figures 1–4 and Supplementary Figure 1, and the code for scoring and replay. [Numerical verification](validation/REPORT.md) · [Data sources and archive sizes](DATA_SOURCES.md) · [Figures extracted from the paper](manuscript/reference) · [Figures redrawn from data](manuscript/reproduced)
 
 ## What counts as evidence of donor identity?
@@ -30,7 +32,7 @@ python release/drive.py
 
 On a POSIX shell, create the environment with `python3.14 -m venv .venv`, activate it with `source .venv/bin/activate`, and use `export OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1`. The remaining Python commands are the same. The verification used the recorded installed environment. Installing the pinned packages into a new environment depends on the availability of wheels for your platform.
 
-The figure command writes PNG/PDF for Figures 1–4 and the original PNG for S1 to `build/figures/`. The verifier compares the numbers at the paper's printed precision, writing `build/paper_comparison.csv`. Two two-decimal displays in the manuscript differ on direct rounding (see the verification report). To check a copy of the exact Word manuscript as well, run `python release/verify.py --manuscript "path/to/manuscript.docx"` after drawing the figures. The manuscript PNGs serve as references. The plotting code reads the scientific inputs independently of those PNGs.
+The figure command writes PNG/PDF for Figures 1–4 and the original PNG for S1 to `build/figures/`. The verifier compares the numbers at the corrected paper’s printed precision, writing `build/paper_comparison.csv`. To verify either the original or the corrected Word copy, run `python release/verify.py --manuscript "path/to/manuscript.docx"` after drawing the figures. The verifier identifies the edition by hash and checks its embedded images. The corrected [Figure 2 artwork](manuscript/corrected/figure_2.png) records the pairing gain of +11.745 percentage points in B and the single-presentation difference of +0.445 points in C.
 
 | Scientific question | Figure inputs relative to the repository root | Production and rendering |
 |---|---|---|
@@ -72,4 +74,4 @@ python release/regenerate.py --blocks 6144 --workers 12 --output build/regenerat
 python release/recount.py --all --raw-dir build/regenerated/raw
 ```
 
-Public authorship, the license for the original project code and derived results, and repository and deposit identifiers await the authors' approval. Source attributions and their recorded terms are in [DATA_SOURCES.md](DATA_SOURCES.md).
+Project code, reader weights, figures and results © 2026 Mehmet Çınar Özcan are available under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Please credit the author, link to the license, and identify modifications. Cite the deposited code with [CITATION.cff](CITATION.cff). Third-party materials retain the terms and attributions in [DATA_SOURCES.md](DATA_SOURCES.md).

@@ -64,6 +64,9 @@ def figure2():
         x,l,h=p.plotted;d=j%2; y=1-j//2+(.09 if d==0 else -.09)
         points(axs[0,1],x,y,l,h,[TEAL,PURPLE][d],["o","s"][d],f"{x:.2f}")
     axs[0,1].set(yticks=[1,0],yticklabels=["Tek sunumla eğitim","Çift farkıyla eğitim"],xlabel="Doğru sıralama (%)",ylim=(-.48,1.55),xlim=(48.5,64))
+    pairing_gain = b[2].plotted[0] - b[3].plotted[0]
+    label = f"Fark {pairing_gain:+.3f} puan".replace(".", ",")
+    axs[0,1].text((b[2].plotted[0]+b[3].plotted[0])/2, .20, label, ha="center", fontsize=8)
     axs[0,1].plot([],[],color=TEAL,marker="o",ls="",label="Aynı blok");axs[0,1].plot([],[],color=PURPLE,marker="s",ls="",label="Farklı blok")
     axs[0,1].legend(fontsize=8,loc="lower right")
     for j,p in enumerate(c[:6]):
