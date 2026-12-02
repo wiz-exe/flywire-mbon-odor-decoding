@@ -1,0 +1,71 @@
+location,measure,computed,printed,rounded_once,status
+1,transferred MBON count,96.0,96,96,pass
+1,downstream target count,96.0,96,96,pass
+1,transfer (ms),375.0,375,375,pass
+1,start (ms),500.0,500,500,pass
+1,end (ms),625.0,625,625,pass
+2A,48 estimate pp,11.344401041666668,11.34,11.34,pass
+2A,48 lo95 pp,10.28103298611111,10.28,10.28,pass
+2A,48 hi95 pp,12.407769097222221,12.41,12.41,pass
+2A,91 estimate pp,11.588541666666668,11.59,11.59,pass
+2A,91 lo95 pp,10.831705729166668,10.83,10.83,pass
+2A,91 hi95 pp,12.348090277777777,12.35,12.35,pass
+2B,pilot51 same_block,52.590603298611114,52.59,52.59,pass
+2B,pilot51 different_block,50.81833189057781,50.82,50.82,pass
+2B,pilot51 pairing_gain,1.7722714080333084,1.772,1.772,pass
+2B manuscript prose,"pilot51 gain, two decimals",1.7722714080333084,1.77,1.77,pass
+2B,pilot48 same_block,61.74858940972222,61.75,61.75,pass
+2B,pilot48 different_block,50.00402418925899,50.00,50.00,pass
+2B,pilot48 pairing_gain,11.744565220463219,11.745,11.745,pass
+2B manuscript prose,"pilot48 gain, two decimals",11.744565220463219,11.75,11.74,rounding discrepancy
+2C,54 source_ba,56.386990017361114,56.39,56.39,pass
+2C,54 chemical_ba,50.59678819444444,50.60,50.60,pass
+2C,54 spike_ba,49.87114800347223,49.87,49.87,pass
+2C,54 chemical_minus_spike_ba,0.7256401909722227,0.726,0.726,pass
+2C,54 primary_lo95,0.355360243055558,0.355,0.355,pass
+2C,54 primary_hi95,1.0972764756944313,1.097,1.097,pass
+2C,89 source_ba,56.85763888888889,56.86,56.86,pass
+2C,89 chemical_ba,50.68223741319444,50.68,50.68,pass
+2C,89 spike_ba,50.23735894097222,50.24,50.24,pass
+2C,89 chemical_minus_spike_ba,0.44487847222222254,0.445,0.445,pass
+2C,89 primary_lo95,0.07188585069444198,0.072,0.072,pass
+2C,89 primary_hi95,0.8151584201388843,0.815,0.815,pass
+2C embedded label,"confirmation difference, two decimals",0.44487847222222254,0.45,0.44,rounding discrepancy
+2A,chemical_hit,22763.0,22763,22763,pass
+2A,target_spikes_hit,18491.0,18491,18491,pass
+3A,different,1057469.0,1057469,1057469,pass
+3A,all,3538944.0,3538944,3538944,pass
+3A,changed percent,29.880919279875577,29.88,29.88,pass
+3A,lower CI,29.837205674913196,29.84,29.84,pass
+3A,upper CI,29.92505744651511,29.93,29.93,pass
+3A,changed targets min,13.0,13,13,pass
+3A,changed targets max,44.0,44,44,pass
+3B,class 0 count,3272.0,3272,3272,pass
+3B,class 0 percent,35.50347222222222,35.50,35.50,pass
+3B,class 1 count,171.0,171,171,pass
+3B,class 1 percent,1.85546875,1.86,1.86,pass
+3B,class 2 count,2977.0,2977,2977,pass
+3B,class 2 percent,32.302517361111114,32.30,32.30,pass
+3B,class 3 count,2796.0,2796,2796,pass
+3B,class 3 percent,30.338541666666668,30.34,30.34,pass
+4A,primary_temporal_minus_total_zero estimate,-0.7812499999999998,-0.78,-0.78,pass
+4A,primary_temporal_minus_total_zero lo95,-3.6241319444444455,-3.62,-3.62,pass
+4A,primary_temporal_minus_total_zero hi95,2.1267361111111107,2.13,2.13,pass
+4A,primary_selected_tonic_minus_zero estimate,-2.473958333333333,-2.47,-2.47,pass
+4A,primary_selected_tonic_minus_zero lo95,-5.034722222222221,-5.03,-5.03,pass
+4A,primary_selected_tonic_minus_zero hi95,0.08680555555555607,0.09,0.09,pass
+4B,mean_spikes_Hz_0mV_375ms,85.91576244212956,85.92,85.92,pass
+4B,mean_spikes_Hz_5mV_500ms,92.93545645254632,92.94,92.94,pass
+4B,Hz estimate,7.019694010416668,7.020,7.020,pass
+4B,Hz lo95,6.995297580295139,6.995,6.995,pass
+4B,Hz hi95,7.04416232638889,7.044,7.044,pass
+S1,one spike,827020.0,827020,827020,pass
+S1,changed denominator,1057469.0,1057469,1057469,pass
+S1,percent of changed,78.2074935530025,78.21,78.21,pass
+S1,percent of all,23.369118019386573,23.37,23.37,pass
+S1,increases,413631.0,413631,413631,pass
+S1,decreases,413389.0,413389,413389,pass
+S1,larger changes,230449.0,230449,230449,pass
+S1,largest difference,11.0,11,11,pass
+S1 control,ridge accuracy,50.16004774305556,50.16,50.16,pass
+S1 control,MLP accuracy,49.98643663194444,49.99,49.99,pass

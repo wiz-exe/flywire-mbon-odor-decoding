@@ -1,0 +1,11 @@
+{
+  "block": 1,
+  "recipient_conditions": 6,
+  "physical_presentations": 12,
+  "own_controls": 6,
+  "exact_event_arrays": 36,
+  "exact_feature_arrays": 4,
+  "recipient_state_and_input_arrays": 34,
+  "donor_state_and_input_arrays": 22,
+  "source_archive_sha256": "6493a7569c56e2ac6eda1d2a29f88327fbd1de9a1ca4a295e25a69c9cd27a2a6"
+}

@@ -24,6 +24,6 @@ results/pilot_41/donor	1536	2151168128	0	0	results/pilot_41/block_manifest.csv
 results/pilot_41/own	1536	115954194	0	0	results/pilot_41/block_manifest.csv
 results/pilot_41/transfer	1536	228502902	0	0	results/pilot_41/block_manifest.csv
 results/pilot_89/raw	6144	15059146961	1	2448469	results/pilot_89/block_manifest.csv
-results/pilot_92/stage_4/native_test	384	940706435	0	0	results/pilot_92/stage_4/test_manifest.csv
+results/pilot_92/stage_4/native_test	384	940706435	0	0	release/native_test_manifest.tsv
 results/pilot_92/stage_4/calibration	192	7117348	192	7117348	results/pilot_92/stage_4/calibration_manifest.csv
 results/pilot_92/stage_4/test	384	14236478	384	14236478	results/pilot_92/stage_4/test_manifest.csv

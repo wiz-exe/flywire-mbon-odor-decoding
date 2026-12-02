@@ -1,0 +1,16 @@
+{
+  "blocks": 6144,
+  "cell_counts_exact": 7077888,
+  "verified_signed_input_vectors": 73728,
+  "changed_cells": 1057469,
+  "one_spike": 827020,
+  "MLP_rate": 0.4998643663194444,
+  "source_single": 0.5685763888888888,
+  "chemical_single": 0.5068223741319444,
+  "target_single": 0.5023735894097222,
+  "chemical_minus_spike_pp": 0.444878472222221,
+  "chemical_wins": 22763,
+  "spike_wins": 18491,
+  "chemical_pairing_gain_pp": 1.7722714080333102,
+  "pair_chem_pairing_gain_pp": 11.74456522046322
+}
