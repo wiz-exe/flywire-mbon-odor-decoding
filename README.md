@@ -6,14 +6,14 @@ Can the identity of an earlier donor odor still be read from the inputs and spik
 
 ## Supplementary data for the final manuscript
 
-The two archives and their checksum list are distributed with GitHub release `v1.1.0`.
+The two archives are available as [v1.1.0 release assets](https://github.com/wiz-exe/flywire-mbon-odor-decoding/releases/tag/v1.1.0).
 
 | File | Contents | Size in bytes |
 |---|---|---:|
-| `Ek_Veri_1.zip` | Reproducibility code and protocols, compact counts and states, reader coefficients, results tables, audits and Figure 3 plotting files. | 8,428,264 |
-| `Ek_Veri_2.zip` | Only the 96 raw recipient blocks of the four-donor control, one numbered file per block. The per-block manifest is in the first archive. | 195,024,029 |
+| [Ek_Veri_1.zip](https://github.com/wiz-exe/flywire-mbon-odor-decoding/releases/download/v1.1.0/Ek_Veri_1.zip) | Reproducibility code and protocols, compact counts and states, reader coefficients, results tables, audits and Figure 3 plotting files. | 8,428,264 |
+| [Ek_Veri_2.zip](https://github.com/wiz-exe/flywire-mbon-odor-decoding/releases/download/v1.1.0/Ek_Veri_2.zip) | Only the 96 raw recipient blocks of the four-donor control, one numbered file per block. The per-block manifest is in the first archive. | 195,024,029 |
 
-Download both ZIPs and `SHA256SUMS.txt` to the same directory. On Linux, run `sha256sum -c SHA256SUMS.txt`. On macOS, use `shasum -a 256 -c SHA256SUMS.txt`. On Windows, run this PowerShell check from that directory.
+Download both ZIPs and [SHA256SUMS.txt](https://github.com/wiz-exe/flywire-mbon-odor-decoding/releases/download/v1.1.0/SHA256SUMS.txt) to the same directory. On Linux, run `sha256sum -c SHA256SUMS.txt`. On macOS, use `shasum -a 256 -c SHA256SUMS.txt`. On Windows, run this PowerShell check from that directory.
 
 ```powershell
 foreach ($line in Get-Content -LiteralPath SHA256SUMS.txt) {
@@ -25,7 +25,7 @@ foreach ($line in Get-Content -LiteralPath SHA256SUMS.txt) {
 }
 ```
 
-The [v1.0.0 software DOI](https://doi.org/10.5281/zenodo.24769889) identifies the original code release. The supplementary data are a separate dataset.
+The [v1.0.0 software DOI](https://doi.org/10.5281/zenodo.24769889) identifies the original code release. The [supplementary data DOI](https://doi.org/10.5281/zenodo.24775663) identifies the two data archives and their checksum list.
 
 ## What counts as evidence of donor identity?
 
