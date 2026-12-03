@@ -4,6 +4,29 @@ Mehmet Çınar Özcan · [ORCID 0009-0006-0482-7867](https://orcid.org/0009-0006
 
 Can the identity of an earlier donor odor still be read from the inputs and spikes of downstream neurons? This repository accompanies the Turkish manuscript on open-loop state transfer in the *Drosophila* FlyWire v783 model. It contains the frozen readers, the data behind Figures 1–4 and Supplementary Figure 1, and the code for scoring and replay. [Numerical verification](validation/REPORT.md) · [Data sources and archive sizes](DATA_SOURCES.md) · [Figures extracted from the paper](manuscript/reference) · [Figures redrawn from data](manuscript/reproduced)
 
+## Supplementary data for the final manuscript
+
+The two archives and their checksum list are distributed with GitHub release `v1.1.0`.
+
+| File | Contents | Size in bytes |
+|---|---|---:|
+| `Ek_Veri_1.zip` | Reproducibility code and protocols, compact counts and states, reader coefficients, results tables, audits and Figure 3 plotting files. | 8,428,264 |
+| `Ek_Veri_2.zip` | Only the 96 raw recipient blocks of the four-donor control, one numbered file per block. The per-block manifest is in the first archive. | 195,024,029 |
+
+Download both ZIPs and `SHA256SUMS.txt` to the same directory. On Linux, run `sha256sum -c SHA256SUMS.txt`. On macOS, use `shasum -a 256 -c SHA256SUMS.txt`. On Windows, run this PowerShell check from that directory.
+
+```powershell
+foreach ($line in Get-Content -LiteralPath SHA256SUMS.txt) {
+    $hash, $file = $line -split '  ', 2
+    if ((Get-FileHash -Algorithm SHA256 -LiteralPath $file).Hash -ne $hash) {
+        throw "SHA-256 mismatch for $file"
+    }
+    Write-Output "OK  $file"
+}
+```
+
+The [v1.0.0 software DOI](https://doi.org/10.5281/zenodo.24769889) identifies the original code release. The supplementary data are a separate dataset.
+
 ## What counts as evidence of donor identity?
 
 A recipient and an independent donor first undergo whole-brain simulations. At 375 ms the replay uses the state of 96 donor mushroom body output neurons (MBONs) with the recipient's recorded inputs. Changing donor A to donor B leaves the physical recipient history and the non-MBON input to the downstream targets matched. The late readout window is [500, 625) ms. An 18-step transmission delay places the corresponding MBON emission window at [498.2, 623.2) ms. The three readouts use MBON arrivals, signed direct chemical input to 96 targets, and those targets' emitted spikes. The comparison describes this open-loop replay.
