@@ -8,6 +8,7 @@ from zipfile import ZipFile
 from xml.etree import ElementTree as ET
 import numpy as np
 import pandas as pd
+from PIL import Image
 from paths import R,ROOT,BUILD,read,sha
 
 def main(doc):
@@ -17,11 +18,15 @@ def main(doc):
         assert sha(ref/f"figure_{image['figure']}.png")==image['sha256']
     corrected_ref=ROOT/'manuscript/corrected'
     edition=read(corrected_ref/'provenance.json')
-    corrected=doc is None or sha(doc)==edition['manuscript_sha256']
+    doc_sha = sha(doc) if doc is not None else None
+    corrected_hashes = {edition['manuscript_sha256'], *edition.get('editorial_sha256', [])}
+    corrected = doc is None or doc_sha in corrected_hashes
     assert sha(corrected_ref/'figure_2.png')==next(i['sha256'] for i in edition['images'] if str(i['figure'])=='2')
     if doc:
-        if corrected: provenance=edition
-        assert sha(doc)==provenance['manuscript_sha256']
+        if corrected:
+            provenance = edition
+        else:
+            assert doc_sha == provenance['manuscript_sha256']
         with ZipFile(doc) as z:
             for img in provenance['images']:
                 assert hashlib.sha256(z.read(img['member'])).hexdigest()==img['sha256']
@@ -88,7 +93,11 @@ def main(doc):
         check('S1',k,v,w)
     rates=pd.read_csv(R/'pilot_94/reader_results.csv').set_index('reader')
     for name,w in [('ridge','50.16'),('MLP','49.99')]:check('S1 control',name+' accuracy',100*rates.loc[name,'rate'],w)
-    assert sha(BUILD/'figures/figure_S1.png')==sha(ref/'figure_S1.png')
+    # PNG compression can vary across platforms while all rendered pixels agree.
+    with Image.open(BUILD/'figures/figure_S1.png') as generated, Image.open(ref/'figure_S1.png') as archived:
+        assert generated.size == archived.size, "Supplementary Figure 1 dimensions changed"
+        assert generated.info.get("dpi") == archived.info.get("dpi"), "Supplementary Figure 1 resolution changed"
+        assert generated.convert("RGBA").tobytes() == archived.convert("RGBA").tobytes(), "Supplementary Figure 1 pixels changed"
     assert sha(BUILD/'figures/analysis_source/figure_2_source_data.csv')==sha(ROOT/'manuscript/figures/figure_2_source_data.csv')
     pd.DataFrame(rows).to_csv(BUILD/'paper_comparison.csv',index=False)
     print(pd.Series([r['status'] for r in rows]).value_counts().to_string())

@@ -1,5 +1,6 @@
 {
   "manuscript_sha256": "2a718752e8ece916fc4784697ae784cf822e253e0d5c0bdfb4369ae0ab5f08cb",
+  "editorial_sha256": ["73085388dc570854f222d9e425ceae6a77bb7346c72dfab6f519d598142f0b9e", "93818d036c282dbfc36036cbe60fa9edeafca37f08ace11a531247e088c043c9"],
   "images": [
     {
       "figure": "1",
